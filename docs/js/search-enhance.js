@@ -96,7 +96,31 @@
     return str.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   }
 
-  /* 仅遍历文本节点并在其中插入 <mark>，不破坏链接等结构 */
+  /* 清理摘要中追加的“单字编码检索文本”（u6f14 形式），只向读者展示正常中文原文 */
+  function cleanSummary(root) {
+    if (!root) {
+      return;
+    }
+    var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null);
+    var nodes = [];
+    var node;
+    while ((node = walker.nextNode())) {
+      if (node.parentNode && node.parentNode.closest && node.parentNode.closest('mark.search-hit')) {
+        continue;
+      }
+      if (node.nodeValue && /\su[0-9a-f]{1,4}(?=\s|$)/.test(node.nodeValue)) {
+        nodes.push(node);
+      }
+    }
+    nodes.forEach(function (textNode) {
+      var cleaned = textNode.nodeValue
+        .replace(/\s+u[0-9a-f]{1,4}(?=\s|$)/g, ' ')
+        .replace(/\s{2,}/g, ' ');
+      textNode.nodeValue = cleaned;
+    });
+  }
+
+  /* 仅遍历文本节点并在其中插入 <mark>，不破坏链接等结构；已高亮节点跳过，避免嵌套标记 */
   function highlightElement(root, terms) {
     if (!root || !terms.length) {
       return;
@@ -106,6 +130,9 @@
     var nodes = [];
     var node;
     while ((node = walker.nextNode())) {
+      if (node.parentNode && node.parentNode.closest && node.parentNode.closest('mark.search-hit')) {
+        continue;
+      }
       if (node.nodeValue && pattern.test(node.nodeValue)) {
         nodes.push(node);
       }
@@ -149,6 +176,7 @@
       return;
     }
     var pending = null;
+    var observer = null;
     function apply() {
       var query = (input.value || '').trim();
       if (query.length < 2) {
@@ -156,15 +184,26 @@
       }
       var terms = extractTerms(query);
       var articles = box.querySelectorAll('article');
-      Array.prototype.forEach.call(articles, function (article) {
-        var title = article.querySelector('h3');
-        var summary = article.querySelector('p');
-        highlightElement(title, terms);
-        highlightElement(summary, terms);
-      });
+      if (observer) {
+        observer.disconnect();
+      }
+      try {
+        Array.prototype.forEach.call(articles, function (article) {
+          var title = article.querySelector('h3');
+          var summary = article.querySelector('p');
+          /* 仅对仍含未高亮文本的节点执行一次清洗与高亮 */
+          cleanSummary(summary);
+          highlightElement(title, terms);
+          highlightElement(summary, terms);
+        });
+      } finally {
+        if (observer) {
+          observer.observe(box, { childList: true, subtree: true });
+        }
+      }
     }
     if (window.MutationObserver) {
-      var observer = new MutationObserver(function () {
+      observer = new MutationObserver(function () {
         if (pending) {
           clearTimeout(pending);
         }

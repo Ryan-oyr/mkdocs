@@ -172,9 +172,10 @@
 
   /* 渲染要点列表：AI 返回的 Markdown 列表或文字行转为 <ul><li>，全部使用 textContent 防注入 */
   function renderBullets(container, content) {
-    var lines = String(content || '')
-      .replace(/\r/g, '')
-      .split('\n')
+    var rawLines = Array.isArray(content)
+      ? content.map(function (item) { return String(item); })
+      : String(content || '').replace(/\r/g, '').split('\n');
+    var lines = rawLines
       .map(function (line) {
         return line.replace(/^\s*(?:[-*•]|\d+[.、)])\s*/, '').replace(/\*\*/g, '').trim();
       })

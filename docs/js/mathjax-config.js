@@ -15,8 +15,8 @@ window.MathJax = {
   }
 };
 
-/* 降级检测：6 秒后 MathJax 仍未完成启动，则给页面打上失败标记，由 CSS 以源码样式展示公式 */
+/* 降级检测：12 秒后 MathJax 仍未完成启动，则给页面打上失败标记，由 CSS 以源码样式展示公式 */
 window.setTimeout(function () {
   var ok = window.MathJax && window.MathJax.startup && window.MathJax.startup.document;
   document.documentElement.classList.add(ok ? 'mathjax-ready' : 'mathjax-failed');
-}, 6000);
+}, 12000);

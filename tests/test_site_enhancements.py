@@ -102,7 +102,7 @@ def test_full_build_outputs_enhancements(tmp_path):
     assert 'page-tags' in demo_html
     for script in [
         'js/mathjax-config.js',
-        'tex-mml-chtml.js',
+        'js/load-mathjax.js',
         'js/mermaid-init.js',
         'js/search-enhance.js',
         'js/ai-config.js',
