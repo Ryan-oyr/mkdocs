@@ -7,11 +7,11 @@ repo_url: https://github.com/mkdocs/mkdocs/
 edit_uri: blob/master/docs/
 
 theme:
-  name: mkdocs
+  name: readthedocs
   color_mode: auto
   user_color_mode_toggle: true
   locale: en
-  analytics: {gtag: 'G-274394082'}
+  analytics: { gtag: "G-274394082" }
   highlightjs: true
   hljs_languages:
     - yaml
@@ -20,15 +20,26 @@ theme:
 nav:
   - Home: index.md
   - Getting Started: getting-started.md
+  - 我的演示: demo.md
+  - jxnu: jxnu.md
   - User Guide: user-guide/
   - Developer Guide: dev-guide/
   - About:
-    - Release Notes: about/release-notes.md
-    - Contributing: about/contributing.md
-    - License: about/license.md
+      - Release Notes: about/release-notes.md
+      - Contributing: about/contributing.md
+      - License: about/license.md
 
 extra_css:
   - css/extra.css
+  - css/enhance.css
+
+extra_javascript:
+  - js/mathjax-config.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+  - js/mermaid-init.js
+  - js/search-enhance.js
+  - js/ai-config.js
+  - js/ai-assistant.js
 
 exclude_docs: |
   *.py
@@ -41,8 +52,14 @@ markdown_extensions:
   - tables
   - pymdownx.highlight:
       use_pygments: false
+  - pymdownx.arithmatex:
+      generic: true
   - pymdownx.snippets
-  - pymdownx.superfences
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
   - callouts
   - mdx_gh_links:
       user: mkdocs
@@ -55,7 +72,8 @@ hooks:
   - docs/hooks.py
 
 plugins:
-  - search
+  - search:
+      min_search_length: 2
   - redirects:
       redirect_maps:
         user-guide/plugins.md: dev-guide/plugins.md
