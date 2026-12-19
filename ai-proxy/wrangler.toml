@@ -1,0 +1,11 @@
+name = "mkdocs-ai-proxy"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+
+# 变量可在此调整；DEEPSEEK_API_KEY 请使用密钥方式配置，切勿写入本文件：
+#   npx wrangler secret put DEEPSEEK_API_KEY
+[vars]
+MODEL = "deepseek-chat"
+# 生产环境建议改为站点域名与本机预览地址，逗号分隔，例如：
+# ALLOWED_ORIGINS = "https://ryan-oyr.github.io,http://localhost:8000,http://127.0.0.1:8765"
+ALLOWED_ORIGINS = "*"

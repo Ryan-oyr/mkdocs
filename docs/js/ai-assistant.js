@@ -317,7 +317,7 @@
     if (!settings.ready) {
       answerBox.appendChild(el('p', {
         className: 'ai-notice',
-        text: 'AI 问答服务尚未配置。可在上方“设置”中填写兼容 OpenAI 的接口地址与模型（API Key 仅保存在本地浏览器），配置后即可基于本页内容提问。'
+        text: 'AI 问答服务尚未配置。站点管理员可按 ai-proxy/README.md 部署代理并在 docs/js/ai-config.js 中填写地址，实现开箱即用；也可在上方“设置”中临时填写接口与密钥（仅保存在本地浏览器）。'
       }));
       setStatus('未配置 AI 接口，已降级为提示信息。');
       return;
@@ -394,11 +394,11 @@
     var stored = loadStoredSettings();
     apiBaseInput = el('input', {
       className: 'ai-input', type: 'text', id: 'ai-api-base',
-      placeholder: '接口地址，如 https://api.openai.com/v1', value: stored.apiBase || config.apiBase || ''
+      placeholder: '接口地址，如 https://xxx.workers.dev 或 https://api.openai.com/v1', value: stored.apiBase || config.apiBase || ''
     });
     modelInput = el('input', {
       className: 'ai-input', type: 'text', id: 'ai-model',
-      placeholder: '模型名，如 gpt-4o-mini', value: stored.model || config.model || ''
+      placeholder: '模型名，如 deepseek-chat', value: stored.model || config.model || ''
     });
     apiKeyInput = el('input', {
       className: 'ai-input', type: 'password', id: 'ai-api-key',
@@ -432,7 +432,7 @@
       el('div', { className: 'ai-settings-actions' }, [saveBtn, clearBtn]),
       el('p', {
         className: 'ai-settings-note',
-        text: 'API Key 仅保存在当前浏览器本地（localStorage），不会写入仓库或站点文件。'
+        text: '若站点已在 docs/js/ai-config.js 配置代理地址，则无需填写 API Key；此处填写的配置仅覆盖当前浏览器，密钥只保存在本地（localStorage），不会写入仓库或站点文件。'
       })
     ]);
 
