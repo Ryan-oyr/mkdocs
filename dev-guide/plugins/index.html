@@ -1,234 +1,206 @@
 <!DOCTYPE html>
-<html lang="en" data-bs-theme="auto">
-    <head>
-        <meta charset="utf-8">
-        <meta http-equiv="X-UA-Compatible" content="IE=edge">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        
-        <meta name="author" content="MkDocs Team">
-        <link rel="canonical" href="https://www.mkdocs.org/dev-guide/plugins/">
-        <link rel="shortcut icon" href="../../img/favicon.ico">
-        <title>Plugins - MkDocs</title>
-        <link href="../../css/bootstrap.min.css" rel="stylesheet">
-        <link href="../../css/fontawesome.min.css" rel="stylesheet">
-        <link href="../../css/brands.min.css" rel="stylesheet">
-        <link href="../../css/solid.min.css" rel="stylesheet">
-        <link href="../../css/v4-font-face.min.css" rel="stylesheet">
-        <link href="../../css/base.css" rel="stylesheet">
-        <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" disabled>
-        <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github-dark.min.css" disabled>
-        <link href="../../assets/_mkdocstrings.css" rel="stylesheet">
-        <link href="../../css/extra.css" rel="stylesheet">
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="author" content="MkDocs Team" /><link rel="canonical" href="https://ryan-oyr.github.io/mkdocs/dev-guide/plugins/" />
+      <link rel="shortcut icon" href="../../img/favicon.ico" />
+    <title>Plugins - MkDocs</title>
+    <link rel="stylesheet" href="../../css/theme.css" />
+    <link rel="stylesheet" href="../../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="../../assets/_mkdocstrings.css" rel="stylesheet" />
+        <link href="../../css/extra.css" rel="stylesheet" />
+        <link href="../../css/enhance.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Plugins";
+        var mkdocs_page_input_path = "dev-guide\\plugins.md";
+        var mkdocs_page_url = "/mkdocs/dev-guide/plugins/";
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
         <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/languages/yaml.min.js"></script>
         <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/languages/django.min.js"></script>
-        <script>hljs.highlightAll();</script>
-        <script async src="https://www.googletagmanager.com/gtag/js?id=G-274394082"></script>
-        <script>
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
+      <script>hljs.highlightAll();</script> 
+      <script async src="https://www.googletagmanager.com/gtag/js?id=G-274394082"></script>
+      <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
 
-          gtag('config', "G-274394082");
-        </script> 
-    </head>
+        gtag('config', "G-274394082");
+      </script>
+</head>
 
-    <body>
-        <div class="navbar fixed-top navbar-expand-lg navbar-dark bg-primary">
-            <div class="container">
-                <a class="navbar-brand" href="../..">MkDocs</a>
-                <!-- Expander button -->
-                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar-collapse" aria-controls="navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
+<body class="wy-body-for-nav" role="document">
 
-                <!-- Expanded navigation -->
-                <div id="navbar-collapse" class="navbar-collapse collapse">
-                        <!-- Main navigation -->
-                        <ul class="nav navbar-nav">
-                            <li class="nav-item">
-                                <a href="../.." class="nav-link">Home</a>
-                            </li>
-                            <li class="nav-item">
-                                <a href="../../getting-started/" class="nav-link">Getting Started</a>
-                            </li>
-                            <li class="nav-item">
-                                <a href="../../jxnu/" class="nav-link">jxnu</a>
-                            </li>
-                            <li class="nav-item dropdown">
-                                <a href="#" class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown"  aria-expanded="false">User Guide</a>
-                                <ul class="dropdown-menu">
-                                    
-<li>
-    <a href="../../user-guide/" class="dropdown-item">User Guide</a>
-</li>
-                                    
-<li>
-    <a href="../../user-guide/installation/" class="dropdown-item">Installation</a>
-</li>
-                                    
-<li>
-    <a href="../../user-guide/writing-your-docs/" class="dropdown-item">Writing Your Docs</a>
-</li>
-                                    
-<li>
-    <a href="../../user-guide/choosing-your-theme/" class="dropdown-item">Choosing Your Theme</a>
-</li>
-                                    
-<li>
-    <a href="../../user-guide/customizing-your-theme/" class="dropdown-item">Customizing Your Theme</a>
-</li>
-                                    
-<li>
-    <a href="../../user-guide/localizing-your-theme/" class="dropdown-item">Localizing Your Theme</a>
-</li>
-                                    
-<li>
-    <a href="../../user-guide/configuration/" class="dropdown-item">Configuration</a>
-</li>
-                                    
-<li>
-    <a href="../../user-guide/cli/" class="dropdown-item">Command Line Interface</a>
-</li>
-                                    
-<li>
-    <a href="../../user-guide/deploying-your-docs/" class="dropdown-item">Deploying Your Docs</a>
-</li>
-                                </ul>
-                            </li>
-                            <li class="nav-item dropdown">
-                                <a href="#" class="nav-link dropdown-toggle active" aria-current="page" role="button" data-bs-toggle="dropdown"  aria-expanded="false">Developer Guide</a>
-                                <ul class="dropdown-menu">
-                                    
-<li>
-    <a href="../" class="dropdown-item">Developer Guide</a>
-</li>
-                                    
-<li>
-    <a href="../themes/" class="dropdown-item">Themes</a>
-</li>
-                                    
-<li>
-    <a href="../translations/" class="dropdown-item">Translations</a>
-</li>
-                                    
-<li>
-    <a href="./" class="dropdown-item active" aria-current="page">Plugins</a>
-</li>
-                                    
-<li>
-    <a href="../api/" class="dropdown-item">API Reference</a>
-</li>
-                                </ul>
-                            </li>
-                            <li class="nav-item dropdown">
-                                <a href="#" class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown"  aria-expanded="false">About</a>
-                                <ul class="dropdown-menu">
-                                    
-<li>
-    <a href="../../about/release-notes/" class="dropdown-item">Release Notes</a>
-</li>
-                                    
-<li>
-    <a href="../../about/contributing/" class="dropdown-item">Contributing</a>
-</li>
-                                    
-<li>
-    <a href="../../about/license/" class="dropdown-item">License</a>
-</li>
-                                </ul>
-                            </li>
-                        </ul>
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href="../.." class="icon icon-home"> MkDocs
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
 
-                    <ul class="nav navbar-nav ms-md-auto">
-                        <li class="nav-item">
-                            <a href="#" class="nav-link" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">
-                                <i class="fa fa-search"></i> Search
-                            </a>
-                        </li>
-                            <li class="nav-item">
-                                <a rel="prev" href="../translations/" class="nav-link">
-                                    <i class="fa fa-arrow-left"></i> Previous
-                                </a>
-                            </li>
-                            <li class="nav-item">
-                                <a rel="next" href="../api/" class="nav-link">
-                                    Next <i class="fa fa-arrow-right"></i>
-                                </a>
-                            </li>
-                            <li class="nav-item">
-                                <a href="https://github.com/mkdocs/mkdocs/blob/master/docs/dev-guide/plugins.md" class="nav-link"><i class="fa-brands fa-github"></i> Edit on GitHub</a>
-                            </li>
-                            <li class="nav-item dropdown">
-                              <button id="theme-menu" aria-expanded="false" data-bs-toggle="dropdown" data-bs-display="static" aria-label="Toggle theme" class="nav-link dropdown-toggle">
-                                <i class="fa-solid fa-circle-half-stroke fa-fw"></i>
-                                <span class="d-lg-none ms-2">Toggle theme</span>
-                              </button>
-                              <ul class="dropdown-menu dropdown-menu-end">
-                                <li>
-                                  <button class="dropdown-item d-flex align-items-center" data-bs-theme-value="light" aria-pressed="false">
-                                    <i class="fa-solid fa-sun fa-fw"></i>
-                                    <span class="ms-2">Light</span>
-                                    <i class="fa-solid fa-check ms-auto d-none"></i>
-                                  </button>
-                                </li>
-                                <li>
-                                  <button class="dropdown-item d-flex align-items-center" data-bs-theme-value="dark" aria-pressed="false">
-                                    <i class="fa-solid fa-moon fa-fw"></i>
-                                    <span class="ms-2">Dark</span>
-                                    <i class="fa-solid fa-check ms-auto d-none"></i>
-                                  </button>
-                                </li>
-                                <li>
-                                  <button class="dropdown-item d-flex align-items-center" data-bs-theme-value="auto" aria-pressed="true">
-                                    <i class="fa-solid fa-circle-half-stroke fa-fw"></i>
-                                    <span class="ms-2">Auto</span>
-                                    <i class="fa-solid fa-check ms-auto"></i>
-                                  </button>
-                                </li>
-                              </ul>
-                            </li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-        <script src="../../js/darkmode.js"></script>
-
-        <div class="container">
-            <div class="row">
-                    <div class="col-md-3"><div class="navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
-    <div class="navbar-header">
-        <button type="button" class="navbar-toggler collapsed" data-bs-toggle="collapse" data-bs-target="#toc-collapse" title="Table of Contents">
-            <span class="fa fa-angle-down"></span>
-        </button>
-    </div>
-
-    
-    <div id="toc-collapse" class="navbar-collapse collapse card bg-body-tertiary">
-        <ul class="nav flex-column">
-            
-            <li class="nav-item" data-bs-level="1"><a href="#mkdocs-plugins" class="nav-link">MkDocs Plugins</a>
-              <ul class="nav flex-column">
-            <li class="nav-item" data-bs-level="2"><a href="#installing-plugins" class="nav-link">Installing Plugins</a>
-              <ul class="nav flex-column">
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../..">Home</a>
+                </li>
               </ul>
-            </li>
-            <li class="nav-item" data-bs-level="2"><a href="#using-plugins" class="nav-link">Using Plugins</a>
-              <ul class="nav flex-column">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../../getting-started/">Getting Started</a>
+                </li>
               </ul>
-            </li>
-            <li class="nav-item" data-bs-level="2"><a href="#developing-plugins" class="nav-link">Developing Plugins</a>
-              <ul class="nav flex-column">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../../demo/">我的演示</a>
+                </li>
               </ul>
-            </li>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../../jxnu/">jxnu</a>
+                </li>
               </ul>
-            </li>
+              <p class="caption"><span class="caption-text">User Guide</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../../user-guide/">User Guide</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../user-guide/installation/">Installation</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../user-guide/writing-your-docs/">Writing Your Docs</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../user-guide/choosing-your-theme/">Choosing Your Theme</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../user-guide/customizing-your-theme/">Customizing Your Theme</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../user-guide/localizing-your-theme/">Localizing Your Theme</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../user-guide/configuration/">Configuration</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../user-guide/cli/">Command Line Interface</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../user-guide/deploying-your-docs/">Deploying Your Docs</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Developer Guide</span></p>
+              <ul class="current">
+                  <li class="toctree-l1"><a class="reference internal" href="../">Developer Guide</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../themes/">Themes</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../translations/">Translations</a>
+                  </li>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">Plugins</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#installing-plugins">Installing Plugins</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#using-plugins">Using Plugins</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#developing-plugins">Developing Plugins</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#baseplugin">BasePlugin</a>
+        <ul>
+    <li class="toctree-l4"><a class="reference internal" href="#config_scheme">config_scheme</a>
+    </li>
+    <li class="toctree-l4"><a class="reference internal" href="#config">config</a>
+    </li>
+    <li class="toctree-l4"><a class="reference internal" href="#load_configoptions">load_config(options)</a>
+    </li>
+    <li class="toctree-l4"><a class="reference internal" href="#on_event_name">on_&lt;event_name&gt;()</a>
+    </li>
         </ul>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#events">Events</a>
+        <ul>
+    <li class="toctree-l4"><a class="reference internal" href="#one-time-events">One-time Events</a>
+    </li>
+    <li class="toctree-l4"><a class="reference internal" href="#global-events">Global Events</a>
+    </li>
+    <li class="toctree-l4"><a class="reference internal" href="#template-events">Template Events</a>
+    </li>
+    <li class="toctree-l4"><a class="reference internal" href="#page-events">Page Events</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#event-priorities">Event Priorities</a>
+        <ul>
+    <li class="toctree-l4"><a class="reference internal" href="#mkdocs.plugins.event_priority">event_priority</a>
+    </li>
+    <li class="toctree-l4"><a class="reference internal" href="#mkdocs.plugins.CombinedEvent">CombinedEvent</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#handling-errors">Handling Errors</a>
+        <ul>
+    <li class="toctree-l4"><a class="reference internal" href="#mkdocs.exceptions.MkDocsException">MkDocsException</a>
+    </li>
+    <li class="toctree-l4"><a class="reference internal" href="#mkdocs.exceptions.ConfigurationError">ConfigurationError</a>
+    </li>
+    <li class="toctree-l4"><a class="reference internal" href="#mkdocs.exceptions.BuildError">BuildError</a>
+    </li>
+    <li class="toctree-l4"><a class="reference internal" href="#mkdocs.exceptions.PluginError">PluginError</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#logging-in-plugins">Logging in plugins</a>
+        <ul>
+    <li class="toctree-l4"><a class="reference internal" href="#mkdocs.plugins.get_plugin_logger">get_plugin_logger</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#entry-point">Entry Point</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#publishing-a-plugin">Publishing a Plugin</a>
+    </li>
+        </ul>
+    </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../api/">API Reference</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">About</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../../about/release-notes/">Release Notes</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../about/contributing/">Contributing</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../about/license/">License</a>
+                  </li>
+              </ul>
+      </div>
     </div>
-</div></div>
-                    <div class="col-md-9" role="main">
+    </nav>
 
-<h1 id="mkdocs-plugins">MkDocs Plugins<a class="headerlink" href="#mkdocs-plugins" title="Permanent link"></a></h1>
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../..">MkDocs</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href="../.." class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">Developer Guide</li>
+      <li class="breadcrumb-item active">Plugins</li>
+    <li class="wy-breadcrumbs-aside">
+          <a href="https://github.com/Ryan-oyr/mkdocs/blob/master/docs/dev-guide/plugins.md" class="icon icon-github"> Edit on GitHub</a>
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="mkdocs-plugins">MkDocs Plugins<a class="headerlink" href="#mkdocs-plugins" title="Permanent link"></a></h1>
 <p>A Guide to installing, using and creating MkDocs Plugins</p>
 <hr />
 <h2 id="installing-plugins">Installing Plugins<a class="headerlink" href="#installing-plugins" title="Permanent link"></a></h2>
@@ -1224,26 +1196,37 @@ system where the plugin object is kept across builds within one <code>mkdocs ser
 For initializing per-build variables (and whenever in doubt), use the <code>on_config</code> event.</p>
 
 
-<p><span class="doc-section-title">Parameters:</span></p>
-    <ul>
-        <li class="doc-section-item field-body">
-            <b><code>command</code></b>
-              (<code><span title="typing.Literal">Literal</span>[&#39;build&#39;, &#39;gh-deploy&#39;, &#39;serve&#39;]</code>)
-          –
-          <div class="doc-md-description">
-            <p>the command that MkDocs was invoked with, e.g. "serve" for <code>mkdocs serve</code>.</p>
-          </div>
-        </li>
-        <li class="doc-section-item field-body">
-            <b><code>dirty</code></b>
-              (<code><span title="bool">bool</span></code>)
-          –
-          <div class="doc-md-description">
-            <p>whether <code>--dirty</code> flag was passed.</p>
-          </div>
-        </li>
-    </ul>
-
+<table class="field-list">
+  <colgroup>
+    <col class="field-name" />
+    <col class="field-body" />
+  </colgroup>
+  <tbody valign="top">
+    <tr class="field">
+      <th class="field-name">Parameters:</th>
+      <td class="field-body">
+        <ul class="first simple">
+            <li>
+              <b><code>command</code></b>
+                  (<code><span title="typing.Literal">Literal</span>[&#39;build&#39;, &#39;gh-deploy&#39;, &#39;serve&#39;]</code>)
+              –
+              <div class="doc-md-description">
+                <p>the command that MkDocs was invoked with, e.g. "serve" for <code>mkdocs serve</code>.</p>
+              </div>
+            </li>
+            <li>
+              <b><code>dirty</code></b>
+                  (<code><span title="bool">bool</span></code>)
+              –
+              <div class="doc-md-description">
+                <p>whether <code>--dirty</code> flag was passed.</p>
+              </div>
+            </li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
     </div>
 
@@ -1287,46 +1270,68 @@ it is activated. For example, additional files or directories could be added
 to the list of "watched" files for auto-reloading.</p>
 
 
-<p><span class="doc-section-title">Parameters:</span></p>
-    <ul>
-        <li class="doc-section-item field-body">
-            <b><code>server</code></b>
-              (<code><a class="autorefs autorefs-internal" title="mkdocs.livereload.LiveReloadServer" href="../api/#mkdocs.livereload.LiveReloadServer">LiveReloadServer</a></code>)
-          –
-          <div class="doc-md-description">
-            <p><code>livereload.Server</code> instance</p>
-          </div>
-        </li>
-        <li class="doc-section-item field-body">
-            <b><code>config</code></b>
-              (<code><span title="mkdocs.config.defaults.MkDocsConfig">MkDocsConfig</span></code>)
-          –
-          <div class="doc-md-description">
-            <p>global configuration object</p>
-          </div>
-        </li>
-        <li class="doc-section-item field-body">
-            <b><code>builder</code></b>
-              (<code><span title="typing.Callable">Callable</span></code>)
-          –
-          <div class="doc-md-description">
-            <p>a callable which gets passed to each call to <code>server.watch</code></p>
-          </div>
-        </li>
-    </ul>
+<table class="field-list">
+  <colgroup>
+    <col class="field-name" />
+    <col class="field-body" />
+  </colgroup>
+  <tbody valign="top">
+    <tr class="field">
+      <th class="field-name">Parameters:</th>
+      <td class="field-body">
+        <ul class="first simple">
+            <li>
+              <b><code>server</code></b>
+                  (<code><a class="autorefs autorefs-internal" title="mkdocs.livereload.LiveReloadServer" href="../api/#mkdocs.livereload.LiveReloadServer">LiveReloadServer</a></code>)
+              –
+              <div class="doc-md-description">
+                <p><code>livereload.Server</code> instance</p>
+              </div>
+            </li>
+            <li>
+              <b><code>config</code></b>
+                  (<code><span title="mkdocs.config.defaults.MkDocsConfig">MkDocsConfig</span></code>)
+              –
+              <div class="doc-md-description">
+                <p>global configuration object</p>
+              </div>
+            </li>
+            <li>
+              <b><code>builder</code></b>
+                  (<code><span title="typing.Callable">Callable</span></code>)
+              –
+              <div class="doc-md-description">
+                <p>a callable which gets passed to each call to <code>server.watch</code></p>
+              </div>
+            </li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
-
-<p><span class="doc-section-title">Returns:</span></p>
-    <ul>
-        <li class="doc-section-item field-body">
-              <code><a class="autorefs autorefs-internal" title="mkdocs.livereload.LiveReloadServer" href="../api/#mkdocs.livereload.LiveReloadServer">LiveReloadServer</a> | None</code>
-          –
-          <div class="doc-md-description">
-            <p><code>livereload.Server</code> instance</p>
-          </div>
-        </li>
-    </ul>
-
+<table class="field-list">
+  <colgroup>
+    <col class="field-name" />
+    <col class="field-body" />
+  </colgroup>
+  <tbody valign="top">
+    <tr class="field">
+      <th class="field-name">Returns:</th>
+      <td class="field-body">
+        <ul class="first simple">
+            <li>
+                  <code><a class="autorefs autorefs-internal" title="mkdocs.livereload.LiveReloadServer" href="../api/#mkdocs.livereload.LiveReloadServer">LiveReloadServer</a> | None</code>
+              –
+              <div class="doc-md-description">
+                <p><code>livereload.Server</code> instance</p>
+              </div>
+            </li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
     </div>
 
@@ -1349,30 +1354,52 @@ after the user configuration is loaded and validated. Any alterations to the
 config should be made here.</p>
 
 
-<p><span class="doc-section-title">Parameters:</span></p>
-    <ul>
-        <li class="doc-section-item field-body">
-            <b><code>config</code></b>
-              (<code><span title="mkdocs.config.defaults.MkDocsConfig">MkDocsConfig</span></code>)
-          –
-          <div class="doc-md-description">
-            <p>global configuration object</p>
-          </div>
-        </li>
-    </ul>
+<table class="field-list">
+  <colgroup>
+    <col class="field-name" />
+    <col class="field-body" />
+  </colgroup>
+  <tbody valign="top">
+    <tr class="field">
+      <th class="field-name">Parameters:</th>
+      <td class="field-body">
+        <ul class="first simple">
+            <li>
+              <b><code>config</code></b>
+                  (<code><span title="mkdocs.config.defaults.MkDocsConfig">MkDocsConfig</span></code>)
+              –
+              <div class="doc-md-description">
+                <p>global configuration object</p>
+              </div>
+            </li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
-
-<p><span class="doc-section-title">Returns:</span></p>
-    <ul>
-        <li class="doc-section-item field-body">
-              <code><span title="mkdocs.config.defaults.MkDocsConfig">MkDocsConfig</span> | None</code>
-          –
-          <div class="doc-md-description">
-            <p>global configuration object</p>
-          </div>
-        </li>
-    </ul>
-
+<table class="field-list">
+  <colgroup>
+    <col class="field-name" />
+    <col class="field-body" />
+  </colgroup>
+  <tbody valign="top">
+    <tr class="field">
+      <th class="field-name">Returns:</th>
+      <td class="field-body">
+        <ul class="first simple">
+            <li>
+                  <code><span title="mkdocs.config.defaults.MkDocsConfig">MkDocsConfig</span> | None</code>
+              –
+              <div class="doc-md-description">
+                <p>global configuration object</p>
+              </div>
+            </li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
     </div>
 
@@ -1390,18 +1417,29 @@ config should be made here.</p>
 pre-build scripts.</p>
 
 
-<p><span class="doc-section-title">Parameters:</span></p>
-    <ul>
-        <li class="doc-section-item field-body">
-            <b><code>config</code></b>
-              (<code><span title="mkdocs.config.defaults.MkDocsConfig">MkDocsConfig</span></code>)
-          –
-          <div class="doc-md-description">
-            <p>global configuration object</p>
-          </div>
-        </li>
-    </ul>
-
+<table class="field-list">
+  <colgroup>
+    <col class="field-name" />
+    <col class="field-body" />
+  </colgroup>
+  <tbody valign="top">
+    <tr class="field">
+      <th class="field-name">Parameters:</th>
+      <td class="field-body">
+        <ul class="first simple">
+            <li>
+              <b><code>config</code></b>
+                  (<code><span title="mkdocs.config.defaults.MkDocsConfig">MkDocsConfig</span></code>)
+              –
+              <div class="doc-md-description">
+                <p>global configuration object</p>
+              </div>
+            </li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
     </div>
 
@@ -1422,38 +1460,60 @@ file objects in the collection. Use <a href="./#page-events">Page Events</a> to 
 specific data.</p>
 
 
-<p><span class="doc-section-title">Parameters:</span></p>
-    <ul>
-        <li class="doc-section-item field-body">
-            <b><code>files</code></b>
-              (<code><a class="autorefs autorefs-internal" title="mkdocs.structure.files.Files" href="../api/#mkdocs.structure.files.Files">Files</a></code>)
-          –
-          <div class="doc-md-description">
-            <p>global files collection</p>
-          </div>
-        </li>
-        <li class="doc-section-item field-body">
-            <b><code>config</code></b>
-              (<code><span title="mkdocs.config.defaults.MkDocsConfig">MkDocsConfig</span></code>)
-          –
-          <div class="doc-md-description">
-            <p>global configuration object</p>
-          </div>
-        </li>
-    </ul>
+<table class="field-list">
+  <colgroup>
+    <col class="field-name" />
+    <col class="field-body" />
+  </colgroup>
+  <tbody valign="top">
+    <tr class="field">
+      <th class="field-name">Parameters:</th>
+      <td class="field-body">
+        <ul class="first simple">
+            <li>
+              <b><code>files</code></b>
+                  (<code><a class="autorefs autorefs-internal" title="mkdocs.structure.files.Files" href="../api/#mkdocs.structure.files.Files">Files</a></code>)
+              –
+              <div class="doc-md-description">
+                <p>global files collection</p>
+              </div>
+            </li>
+            <li>
+              <b><code>config</code></b>
+                  (<code><span title="mkdocs.config.defaults.MkDocsConfig">MkDocsConfig</span></code>)
+              –
+              <div class="doc-md-description">
+                <p>global configuration object</p>
+              </div>
+            </li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
-
-<p><span class="doc-section-title">Returns:</span></p>
-    <ul>
-        <li class="doc-section-item field-body">
-              <code><a class="autorefs autorefs-internal" title="mkdocs.structure.files.Files" href="../api/#mkdocs.structure.files.Files">Files</a> | None</code>
-          –
-          <div class="doc-md-description">
-            <p>global files collection</p>
-          </div>
-        </li>
-    </ul>
-
+<table class="field-list">
+  <colgroup>
+    <col class="field-name" />
+    <col class="field-body" />
+  </colgroup>
+  <tbody valign="top">
+    <tr class="field">
+      <th class="field-name">Returns:</th>
+      <td class="field-body">
+        <ul class="first simple">
+            <li>
+                  <code><a class="autorefs autorefs-internal" title="mkdocs.structure.files.Files" href="../api/#mkdocs.structure.files.Files">Files</a> | None</code>
+              –
+              <div class="doc-md-description">
+                <p>global files collection</p>
+              </div>
+            </li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
     </div>
 
@@ -1471,46 +1531,68 @@ specific data.</p>
 be used to alter the site navigation.</p>
 
 
-<p><span class="doc-section-title">Parameters:</span></p>
-    <ul>
-        <li class="doc-section-item field-body">
-            <b><code>nav</code></b>
-              (<code><a class="autorefs autorefs-internal" title="mkdocs.structure.nav.Navigation" href="../themes/#mkdocs.structure.nav.Navigation">Navigation</a></code>)
-          –
-          <div class="doc-md-description">
-            <p>global navigation object</p>
-          </div>
-        </li>
-        <li class="doc-section-item field-body">
-            <b><code>config</code></b>
-              (<code><span title="mkdocs.config.defaults.MkDocsConfig">MkDocsConfig</span></code>)
-          –
-          <div class="doc-md-description">
-            <p>global configuration object</p>
-          </div>
-        </li>
-        <li class="doc-section-item field-body">
-            <b><code>files</code></b>
-              (<code><a class="autorefs autorefs-internal" title="mkdocs.structure.files.Files" href="../api/#mkdocs.structure.files.Files">Files</a></code>)
-          –
-          <div class="doc-md-description">
-            <p>global files collection</p>
-          </div>
-        </li>
-    </ul>
+<table class="field-list">
+  <colgroup>
+    <col class="field-name" />
+    <col class="field-body" />
+  </colgroup>
+  <tbody valign="top">
+    <tr class="field">
+      <th class="field-name">Parameters:</th>
+      <td class="field-body">
+        <ul class="first simple">
+            <li>
+              <b><code>nav</code></b>
+                  (<code><a class="autorefs autorefs-internal" title="mkdocs.structure.nav.Navigation" href="../themes/#mkdocs.structure.nav.Navigation">Navigation</a></code>)
+              –
+              <div class="doc-md-description">
+                <p>global navigation object</p>
+              </div>
+            </li>
+            <li>
+              <b><code>config</code></b>
+                  (<code><span title="mkdocs.config.defaults.MkDocsConfig">MkDocsConfig</span></code>)
+              –
+              <div class="doc-md-description">
+                <p>global configuration object</p>
+              </div>
+            </li>
+            <li>
+              <b><code>files</code></b>
+                  (<code><a class="autorefs autorefs-internal" title="mkdocs.structure.files.Files" href="../api/#mkdocs.structure.files.Files">Files</a></code>)
+              –
+              <div class="doc-md-description">
+                <p>global files collection</p>
+              </div>
+            </li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
-
-<p><span class="doc-section-title">Returns:</span></p>
-    <ul>
-        <li class="doc-section-item field-body">
-              <code><a class="autorefs autorefs-internal" title="mkdocs.structure.nav.Navigation" href="../themes/#mkdocs.structure.nav.Navigation">Navigation</a> | None</code>
-          –
-          <div class="doc-md-description">
-            <p>global navigation object</p>
-          </div>
-        </li>
-    </ul>
-
+<table class="field-list">
+  <colgroup>
+    <col class="field-name" />
+    <col class="field-body" />
+  </colgroup>
+  <tbody valign="top">
+    <tr class="field">
+      <th class="field-name">Returns:</th>
+      <td class="field-body">
+        <ul class="first simple">
+            <li>
+                  <code><a class="autorefs autorefs-internal" title="mkdocs.structure.nav.Navigation" href="../themes/#mkdocs.structure.nav.Navigation">Navigation</a> | None</code>
+              –
+              <div class="doc-md-description">
+                <p>global navigation object</p>
+              </div>
+            </li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
     </div>
 
@@ -1529,46 +1611,68 @@ and can be used to alter the
 <a href="https://jinja.palletsprojects.com/en/latest/api/#jinja2.Environment">Jinja environment</a>.</p>
 
 
-<p><span class="doc-section-title">Parameters:</span></p>
-    <ul>
-        <li class="doc-section-item field-body">
-            <b><code>env</code></b>
-              (<code><span title="jinja2.Environment">Environment</span></code>)
-          –
-          <div class="doc-md-description">
-            <p>global Jinja environment</p>
-          </div>
-        </li>
-        <li class="doc-section-item field-body">
-            <b><code>config</code></b>
-              (<code><span title="mkdocs.config.defaults.MkDocsConfig">MkDocsConfig</span></code>)
-          –
-          <div class="doc-md-description">
-            <p>global configuration object</p>
-          </div>
-        </li>
-        <li class="doc-section-item field-body">
-            <b><code>files</code></b>
-              (<code><a class="autorefs autorefs-internal" title="mkdocs.structure.files.Files" href="../api/#mkdocs.structure.files.Files">Files</a></code>)
-          –
-          <div class="doc-md-description">
-            <p>global files collection</p>
-          </div>
-        </li>
-    </ul>
+<table class="field-list">
+  <colgroup>
+    <col class="field-name" />
+    <col class="field-body" />
+  </colgroup>
+  <tbody valign="top">
+    <tr class="field">
+      <th class="field-name">Parameters:</th>
+      <td class="field-body">
+        <ul class="first simple">
+            <li>
+              <b><code>env</code></b>
+                  (<code><span title="jinja2.Environment">Environment</span></code>)
+              –
+              <div class="doc-md-description">
+                <p>global Jinja environment</p>
+              </div>
+            </li>
+            <li>
+              <b><code>config</code></b>
+                  (<code><span title="mkdocs.config.defaults.MkDocsConfig">MkDocsConfig</span></code>)
+              –
+              <div class="doc-md-description">
+                <p>global configuration object</p>
+              </div>
+            </li>
+            <li>
+              <b><code>files</code></b>
+                  (<code><a class="autorefs autorefs-internal" title="mkdocs.structure.files.Files" href="../api/#mkdocs.structure.files.Files">Files</a></code>)
+              –
+              <div class="doc-md-description">
+                <p>global files collection</p>
+              </div>
+            </li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
-
-<p><span class="doc-section-title">Returns:</span></p>
-    <ul>
-        <li class="doc-section-item field-body">
-              <code><span title="jinja2.Environment">Environment</span> | None</code>
-          –
-          <div class="doc-md-description">
-            <p>global Jinja Environment</p>
-          </div>
-        </li>
-    </ul>
-
+<table class="field-list">
+  <colgroup>
+    <col class="field-name" />
+    <col class="field-body" />
+  </colgroup>
+  <tbody valign="top">
+    <tr class="field">
+      <th class="field-name">Returns:</th>
+      <td class="field-body">
+        <ul class="first simple">
+            <li>
+                  <code><span title="jinja2.Environment">Environment</span> | None</code>
+              –
+              <div class="doc-md-description">
+                <p>global Jinja Environment</p>
+              </div>
+            </li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
     </div>
 
@@ -1586,18 +1690,29 @@ and can be used to alter the
 post-build scripts.</p>
 
 
-<p><span class="doc-section-title">Parameters:</span></p>
-    <ul>
-        <li class="doc-section-item field-body">
-            <b><code>config</code></b>
-              (<code><span title="mkdocs.config.defaults.MkDocsConfig">MkDocsConfig</span></code>)
-          –
-          <div class="doc-md-description">
-            <p>global configuration object</p>
-          </div>
-        </li>
-    </ul>
-
+<table class="field-list">
+  <colgroup>
+    <col class="field-name" />
+    <col class="field-body" />
+  </colgroup>
+  <tbody valign="top">
+    <tr class="field">
+      <th class="field-name">Parameters:</th>
+      <td class="field-body">
+        <ul class="first simple">
+            <li>
+              <b><code>config</code></b>
+                  (<code><span title="mkdocs.config.defaults.MkDocsConfig">MkDocsConfig</span></code>)
+              –
+              <div class="doc-md-description">
+                <p>global configuration object</p>
+              </div>
+            </li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
     </div>
 
@@ -1618,18 +1733,29 @@ events which were scheduled to run after the error will have been skipped. See
 <a href="./#handling-errors">Handling Errors</a> for more details.</p>
 
 
-<p><span class="doc-section-title">Parameters:</span></p>
-    <ul>
-        <li class="doc-section-item field-body">
-            <b><code>error</code></b>
-              (<code><span title="Exception">Exception</span></code>)
-          –
-          <div class="doc-md-description">
-            <p>exception raised</p>
-          </div>
-        </li>
-    </ul>
-
+<table class="field-list">
+  <colgroup>
+    <col class="field-name" />
+    <col class="field-body" />
+  </colgroup>
+  <tbody valign="top">
+    <tr class="field">
+      <th class="field-name">Parameters:</th>
+      <td class="field-body">
+        <ul class="first simple">
+            <li>
+              <b><code>error</code></b>
+                  (<code><span title="Exception">Exception</span></code>)
+              –
+              <div class="doc-md-description">
+                <p>exception raised</p>
+              </div>
+            </li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
     </div>
 
@@ -1652,46 +1778,68 @@ called after the <a href="#on_env">env</a> event and before any <a href="#page-e
 loaded and can be used to alter the template.</p>
 
 
-<p><span class="doc-section-title">Parameters:</span></p>
-    <ul>
-        <li class="doc-section-item field-body">
-            <b><code>template</code></b>
-              (<code><span title="jinja2.Template">Template</span></code>)
-          –
-          <div class="doc-md-description">
-            <p>a Jinja2 <a href="https://jinja.palletsprojects.com/en/latest/api/#jinja2.Template">Template</a> object</p>
-          </div>
-        </li>
-        <li class="doc-section-item field-body">
-            <b><code>template_name</code></b>
-              (<code><span title="str">str</span></code>)
-          –
-          <div class="doc-md-description">
-            <p>string filename of template</p>
-          </div>
-        </li>
-        <li class="doc-section-item field-body">
-            <b><code>config</code></b>
-              (<code><span title="mkdocs.config.defaults.MkDocsConfig">MkDocsConfig</span></code>)
-          –
-          <div class="doc-md-description">
-            <p>global configuration object</p>
-          </div>
-        </li>
-    </ul>
+<table class="field-list">
+  <colgroup>
+    <col class="field-name" />
+    <col class="field-body" />
+  </colgroup>
+  <tbody valign="top">
+    <tr class="field">
+      <th class="field-name">Parameters:</th>
+      <td class="field-body">
+        <ul class="first simple">
+            <li>
+              <b><code>template</code></b>
+                  (<code><span title="jinja2.Template">Template</span></code>)
+              –
+              <div class="doc-md-description">
+                <p>a Jinja2 <a href="https://jinja.palletsprojects.com/en/latest/api/#jinja2.Template">Template</a> object</p>
+              </div>
+            </li>
+            <li>
+              <b><code>template_name</code></b>
+                  (<code><span title="str">str</span></code>)
+              –
+              <div class="doc-md-description">
+                <p>string filename of template</p>
+              </div>
+            </li>
+            <li>
+              <b><code>config</code></b>
+                  (<code><span title="mkdocs.config.defaults.MkDocsConfig">MkDocsConfig</span></code>)
+              –
+              <div class="doc-md-description">
+                <p>global configuration object</p>
+              </div>
+            </li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
-
-<p><span class="doc-section-title">Returns:</span></p>
-    <ul>
-        <li class="doc-section-item field-body">
-              <code><span title="jinja2.Template">Template</span> | None</code>
-          –
-          <div class="doc-md-description">
-            <p>a Jinja2 <a href="https://jinja.palletsprojects.com/en/latest/api/#jinja2.Template">Template</a> object</p>
-          </div>
-        </li>
-    </ul>
-
+<table class="field-list">
+  <colgroup>
+    <col class="field-name" />
+    <col class="field-body" />
+  </colgroup>
+  <tbody valign="top">
+    <tr class="field">
+      <th class="field-name">Returns:</th>
+      <td class="field-body">
+        <ul class="first simple">
+            <li>
+                  <code><span title="jinja2.Template">Template</span> | None</code>
+              –
+              <div class="doc-md-description">
+                <p>a Jinja2 <a href="https://jinja.palletsprojects.com/en/latest/api/#jinja2.Template">Template</a> object</p>
+              </div>
+            </li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
     </div>
 
@@ -1710,46 +1858,68 @@ for the subject template and can be used to alter the context for that specific
 template only.</p>
 
 
-<p><span class="doc-section-title">Parameters:</span></p>
-    <ul>
-        <li class="doc-section-item field-body">
-            <b><code>context</code></b>
-              (<code><a class="autorefs autorefs-internal" title="mkdocs.utils.templates.TemplateContext" href="../api/#mkdocs.utils.templates.TemplateContext">TemplateContext</a></code>)
-          –
-          <div class="doc-md-description">
-            <p>dict of template context variables</p>
-          </div>
-        </li>
-        <li class="doc-section-item field-body">
-            <b><code>template_name</code></b>
-              (<code><span title="str">str</span></code>)
-          –
-          <div class="doc-md-description">
-            <p>string filename of template</p>
-          </div>
-        </li>
-        <li class="doc-section-item field-body">
-            <b><code>config</code></b>
-              (<code><span title="mkdocs.config.defaults.MkDocsConfig">MkDocsConfig</span></code>)
-          –
-          <div class="doc-md-description">
-            <p>global configuration object</p>
-          </div>
-        </li>
-    </ul>
+<table class="field-list">
+  <colgroup>
+    <col class="field-name" />
+    <col class="field-body" />
+  </colgroup>
+  <tbody valign="top">
+    <tr class="field">
+      <th class="field-name">Parameters:</th>
+      <td class="field-body">
+        <ul class="first simple">
+            <li>
+              <b><code>context</code></b>
+                  (<code><a class="autorefs autorefs-internal" title="mkdocs.utils.templates.TemplateContext" href="../api/#mkdocs.utils.templates.TemplateContext">TemplateContext</a></code>)
+              –
+              <div class="doc-md-description">
+                <p>dict of template context variables</p>
+              </div>
+            </li>
+            <li>
+              <b><code>template_name</code></b>
+                  (<code><span title="str">str</span></code>)
+              –
+              <div class="doc-md-description">
+                <p>string filename of template</p>
+              </div>
+            </li>
+            <li>
+              <b><code>config</code></b>
+                  (<code><span title="mkdocs.config.defaults.MkDocsConfig">MkDocsConfig</span></code>)
+              –
+              <div class="doc-md-description">
+                <p>global configuration object</p>
+              </div>
+            </li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
-
-<p><span class="doc-section-title">Returns:</span></p>
-    <ul>
-        <li class="doc-section-item field-body">
-              <code><a class="autorefs autorefs-internal" title="mkdocs.utils.templates.TemplateContext" href="../api/#mkdocs.utils.templates.TemplateContext">TemplateContext</a> | None</code>
-          –
-          <div class="doc-md-description">
-            <p>dict of template context variables</p>
-          </div>
-        </li>
-    </ul>
-
+<table class="field-list">
+  <colgroup>
+    <col class="field-name" />
+    <col class="field-body" />
+  </colgroup>
+  <tbody valign="top">
+    <tr class="field">
+      <th class="field-name">Returns:</th>
+      <td class="field-body">
+        <ul class="first simple">
+            <li>
+                  <code><a class="autorefs autorefs-internal" title="mkdocs.utils.templates.TemplateContext" href="../api/#mkdocs.utils.templates.TemplateContext">TemplateContext</a> | None</code>
+              –
+              <div class="doc-md-description">
+                <p>dict of template context variables</p>
+              </div>
+            </li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
     </div>
 
@@ -1769,46 +1939,68 @@ If an empty string is returned, the template is skipped and nothing is is
 written to disc.</p>
 
 
-<p><span class="doc-section-title">Parameters:</span></p>
-    <ul>
-        <li class="doc-section-item field-body">
-            <b><code>output_content</code></b>
-              (<code><span title="str">str</span></code>)
-          –
-          <div class="doc-md-description">
-            <p>output of rendered template as string</p>
-          </div>
-        </li>
-        <li class="doc-section-item field-body">
-            <b><code>template_name</code></b>
-              (<code><span title="str">str</span></code>)
-          –
-          <div class="doc-md-description">
-            <p>string filename of template</p>
-          </div>
-        </li>
-        <li class="doc-section-item field-body">
-            <b><code>config</code></b>
-              (<code><span title="mkdocs.config.defaults.MkDocsConfig">MkDocsConfig</span></code>)
-          –
-          <div class="doc-md-description">
-            <p>global configuration object</p>
-          </div>
-        </li>
-    </ul>
+<table class="field-list">
+  <colgroup>
+    <col class="field-name" />
+    <col class="field-body" />
+  </colgroup>
+  <tbody valign="top">
+    <tr class="field">
+      <th class="field-name">Parameters:</th>
+      <td class="field-body">
+        <ul class="first simple">
+            <li>
+              <b><code>output_content</code></b>
+                  (<code><span title="str">str</span></code>)
+              –
+              <div class="doc-md-description">
+                <p>output of rendered template as string</p>
+              </div>
+            </li>
+            <li>
+              <b><code>template_name</code></b>
+                  (<code><span title="str">str</span></code>)
+              –
+              <div class="doc-md-description">
+                <p>string filename of template</p>
+              </div>
+            </li>
+            <li>
+              <b><code>config</code></b>
+                  (<code><span title="mkdocs.config.defaults.MkDocsConfig">MkDocsConfig</span></code>)
+              –
+              <div class="doc-md-description">
+                <p>global configuration object</p>
+              </div>
+            </li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
-
-<p><span class="doc-section-title">Returns:</span></p>
-    <ul>
-        <li class="doc-section-item field-body">
-              <code><span title="str">str</span> | None</code>
-          –
-          <div class="doc-md-description">
-            <p>output of rendered template as string</p>
-          </div>
-        </li>
-    </ul>
-
+<table class="field-list">
+  <colgroup>
+    <col class="field-name" />
+    <col class="field-body" />
+  </colgroup>
+  <tbody valign="top">
+    <tr class="field">
+      <th class="field-name">Returns:</th>
+      <td class="field-body">
+        <ul class="first simple">
+            <li>
+                  <code><span title="str">str</span> | None</code>
+              –
+              <div class="doc-md-description">
+                <p>output of rendered template as string</p>
+              </div>
+            </li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
     </div>
 
@@ -1830,46 +2022,68 @@ page events are called after the <a href="#on_post_template">post_template</a> e
 page and can be used to alter the <code>Page</code> instance.</p>
 
 
-<p><span class="doc-section-title">Parameters:</span></p>
-    <ul>
-        <li class="doc-section-item field-body">
-            <b><code>page</code></b>
-              (<code><a class="autorefs autorefs-internal" title="mkdocs.structure.pages.Page" href="../themes/#mkdocs.structure.pages.Page">Page</a></code>)
-          –
-          <div class="doc-md-description">
-            <p><code>mkdocs.structure.pages.Page</code> instance</p>
-          </div>
-        </li>
-        <li class="doc-section-item field-body">
-            <b><code>config</code></b>
-              (<code><span title="mkdocs.config.defaults.MkDocsConfig">MkDocsConfig</span></code>)
-          –
-          <div class="doc-md-description">
-            <p>global configuration object</p>
-          </div>
-        </li>
-        <li class="doc-section-item field-body">
-            <b><code>files</code></b>
-              (<code><a class="autorefs autorefs-internal" title="mkdocs.structure.files.Files" href="../api/#mkdocs.structure.files.Files">Files</a></code>)
-          –
-          <div class="doc-md-description">
-            <p>global files collection</p>
-          </div>
-        </li>
-    </ul>
+<table class="field-list">
+  <colgroup>
+    <col class="field-name" />
+    <col class="field-body" />
+  </colgroup>
+  <tbody valign="top">
+    <tr class="field">
+      <th class="field-name">Parameters:</th>
+      <td class="field-body">
+        <ul class="first simple">
+            <li>
+              <b><code>page</code></b>
+                  (<code><a class="autorefs autorefs-internal" title="mkdocs.structure.pages.Page" href="../themes/#mkdocs.structure.pages.Page">Page</a></code>)
+              –
+              <div class="doc-md-description">
+                <p><code>mkdocs.structure.pages.Page</code> instance</p>
+              </div>
+            </li>
+            <li>
+              <b><code>config</code></b>
+                  (<code><span title="mkdocs.config.defaults.MkDocsConfig">MkDocsConfig</span></code>)
+              –
+              <div class="doc-md-description">
+                <p>global configuration object</p>
+              </div>
+            </li>
+            <li>
+              <b><code>files</code></b>
+                  (<code><a class="autorefs autorefs-internal" title="mkdocs.structure.files.Files" href="../api/#mkdocs.structure.files.Files">Files</a></code>)
+              –
+              <div class="doc-md-description">
+                <p>global files collection</p>
+              </div>
+            </li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
-
-<p><span class="doc-section-title">Returns:</span></p>
-    <ul>
-        <li class="doc-section-item field-body">
-              <code><a class="autorefs autorefs-internal" title="mkdocs.structure.pages.Page" href="../themes/#mkdocs.structure.pages.Page">Page</a> | None</code>
-          –
-          <div class="doc-md-description">
-            <p><code>mkdocs.structure.pages.Page</code> instance</p>
-          </div>
-        </li>
-    </ul>
-
+<table class="field-list">
+  <colgroup>
+    <col class="field-name" />
+    <col class="field-body" />
+  </colgroup>
+  <tbody valign="top">
+    <tr class="field">
+      <th class="field-name">Returns:</th>
+      <td class="field-body">
+        <ul class="first simple">
+            <li>
+                  <code><a class="autorefs autorefs-internal" title="mkdocs.structure.pages.Page" href="../themes/#mkdocs.structure.pages.Page">Page</a> | None</code>
+              –
+              <div class="doc-md-description">
+                <p><code>mkdocs.structure.pages.Page</code> instance</p>
+              </div>
+            </li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
     </div>
 
@@ -1895,39 +2109,61 @@ page and can be used to alter the <code>Page</code> instance.</p>
 the contents of a page's source from the filesystem.</p>
 
 
-<p><span class="doc-section-title">Parameters:</span></p>
-    <ul>
-        <li class="doc-section-item field-body">
-            <b><code>page</code></b>
-              (<code><a class="autorefs autorefs-internal" title="mkdocs.structure.pages.Page" href="../themes/#mkdocs.structure.pages.Page">Page</a></code>)
-          –
-          <div class="doc-md-description">
-            <p><code>mkdocs.structure.pages.Page</code> instance</p>
-          </div>
-        </li>
-        <li class="doc-section-item field-body">
-            <b><code>config</code></b>
-              (<code><span title="mkdocs.config.defaults.MkDocsConfig">MkDocsConfig</span></code>)
-          –
-          <div class="doc-md-description">
-            <p>global configuration object</p>
-          </div>
-        </li>
-    </ul>
+<table class="field-list">
+  <colgroup>
+    <col class="field-name" />
+    <col class="field-body" />
+  </colgroup>
+  <tbody valign="top">
+    <tr class="field">
+      <th class="field-name">Parameters:</th>
+      <td class="field-body">
+        <ul class="first simple">
+            <li>
+              <b><code>page</code></b>
+                  (<code><a class="autorefs autorefs-internal" title="mkdocs.structure.pages.Page" href="../themes/#mkdocs.structure.pages.Page">Page</a></code>)
+              –
+              <div class="doc-md-description">
+                <p><code>mkdocs.structure.pages.Page</code> instance</p>
+              </div>
+            </li>
+            <li>
+              <b><code>config</code></b>
+                  (<code><span title="mkdocs.config.defaults.MkDocsConfig">MkDocsConfig</span></code>)
+              –
+              <div class="doc-md-description">
+                <p>global configuration object</p>
+              </div>
+            </li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
-
-<p><span class="doc-section-title">Returns:</span></p>
-    <ul>
-        <li class="doc-section-item field-body">
-              <code><span title="str">str</span> | None</code>
-          –
-          <div class="doc-md-description">
-            <p>The raw source for a page as unicode string. If <code>None</code> is returned, the
+<table class="field-list">
+  <colgroup>
+    <col class="field-name" />
+    <col class="field-body" />
+  </colgroup>
+  <tbody valign="top">
+    <tr class="field">
+      <th class="field-name">Returns:</th>
+      <td class="field-body">
+        <ul class="first simple">
+            <li>
+                  <code><span title="str">str</span> | None</code>
+              –
+              <div class="doc-md-description">
+                <p>The raw source for a page as unicode string. If <code>None</code> is returned, the
 default loading from a file will be performed.</p>
-          </div>
-        </li>
-    </ul>
-
+              </div>
+            </li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
     </div>
 
@@ -1946,54 +2182,76 @@ from file and can be used to alter the Markdown source text. The meta-
 data has been stripped off and is available as <code>page.meta</code> at this point.</p>
 
 
-<p><span class="doc-section-title">Parameters:</span></p>
-    <ul>
-        <li class="doc-section-item field-body">
-            <b><code>markdown</code></b>
-              (<code><span title="str">str</span></code>)
-          –
-          <div class="doc-md-description">
-            <p>Markdown source text of page as string</p>
-          </div>
-        </li>
-        <li class="doc-section-item field-body">
-            <b><code>page</code></b>
-              (<code><a class="autorefs autorefs-internal" title="mkdocs.structure.pages.Page" href="../themes/#mkdocs.structure.pages.Page">Page</a></code>)
-          –
-          <div class="doc-md-description">
-            <p><code>mkdocs.structure.pages.Page</code> instance</p>
-          </div>
-        </li>
-        <li class="doc-section-item field-body">
-            <b><code>config</code></b>
-              (<code><span title="mkdocs.config.defaults.MkDocsConfig">MkDocsConfig</span></code>)
-          –
-          <div class="doc-md-description">
-            <p>global configuration object</p>
-          </div>
-        </li>
-        <li class="doc-section-item field-body">
-            <b><code>files</code></b>
-              (<code><a class="autorefs autorefs-internal" title="mkdocs.structure.files.Files" href="../api/#mkdocs.structure.files.Files">Files</a></code>)
-          –
-          <div class="doc-md-description">
-            <p>global files collection</p>
-          </div>
-        </li>
-    </ul>
+<table class="field-list">
+  <colgroup>
+    <col class="field-name" />
+    <col class="field-body" />
+  </colgroup>
+  <tbody valign="top">
+    <tr class="field">
+      <th class="field-name">Parameters:</th>
+      <td class="field-body">
+        <ul class="first simple">
+            <li>
+              <b><code>markdown</code></b>
+                  (<code><span title="str">str</span></code>)
+              –
+              <div class="doc-md-description">
+                <p>Markdown source text of page as string</p>
+              </div>
+            </li>
+            <li>
+              <b><code>page</code></b>
+                  (<code><a class="autorefs autorefs-internal" title="mkdocs.structure.pages.Page" href="../themes/#mkdocs.structure.pages.Page">Page</a></code>)
+              –
+              <div class="doc-md-description">
+                <p><code>mkdocs.structure.pages.Page</code> instance</p>
+              </div>
+            </li>
+            <li>
+              <b><code>config</code></b>
+                  (<code><span title="mkdocs.config.defaults.MkDocsConfig">MkDocsConfig</span></code>)
+              –
+              <div class="doc-md-description">
+                <p>global configuration object</p>
+              </div>
+            </li>
+            <li>
+              <b><code>files</code></b>
+                  (<code><a class="autorefs autorefs-internal" title="mkdocs.structure.files.Files" href="../api/#mkdocs.structure.files.Files">Files</a></code>)
+              –
+              <div class="doc-md-description">
+                <p>global files collection</p>
+              </div>
+            </li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
-
-<p><span class="doc-section-title">Returns:</span></p>
-    <ul>
-        <li class="doc-section-item field-body">
-              <code><span title="str">str</span> | None</code>
-          –
-          <div class="doc-md-description">
-            <p>Markdown source text of page as string</p>
-          </div>
-        </li>
-    </ul>
-
+<table class="field-list">
+  <colgroup>
+    <col class="field-name" />
+    <col class="field-body" />
+  </colgroup>
+  <tbody valign="top">
+    <tr class="field">
+      <th class="field-name">Returns:</th>
+      <td class="field-body">
+        <ul class="first simple">
+            <li>
+                  <code><span title="str">str</span> | None</code>
+              –
+              <div class="doc-md-description">
+                <p>Markdown source text of page as string</p>
+              </div>
+            </li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
     </div>
 
@@ -2012,54 +2270,76 @@ HTML (but before being passed to a template) and can be used to alter the
 HTML body of the page.</p>
 
 
-<p><span class="doc-section-title">Parameters:</span></p>
-    <ul>
-        <li class="doc-section-item field-body">
-            <b><code>html</code></b>
-              (<code><span title="str">str</span></code>)
-          –
-          <div class="doc-md-description">
-            <p>HTML rendered from Markdown source as string</p>
-          </div>
-        </li>
-        <li class="doc-section-item field-body">
-            <b><code>page</code></b>
-              (<code><a class="autorefs autorefs-internal" title="mkdocs.structure.pages.Page" href="../themes/#mkdocs.structure.pages.Page">Page</a></code>)
-          –
-          <div class="doc-md-description">
-            <p><code>mkdocs.structure.pages.Page</code> instance</p>
-          </div>
-        </li>
-        <li class="doc-section-item field-body">
-            <b><code>config</code></b>
-              (<code><span title="mkdocs.config.defaults.MkDocsConfig">MkDocsConfig</span></code>)
-          –
-          <div class="doc-md-description">
-            <p>global configuration object</p>
-          </div>
-        </li>
-        <li class="doc-section-item field-body">
-            <b><code>files</code></b>
-              (<code><a class="autorefs autorefs-internal" title="mkdocs.structure.files.Files" href="../api/#mkdocs.structure.files.Files">Files</a></code>)
-          –
-          <div class="doc-md-description">
-            <p>global files collection</p>
-          </div>
-        </li>
-    </ul>
+<table class="field-list">
+  <colgroup>
+    <col class="field-name" />
+    <col class="field-body" />
+  </colgroup>
+  <tbody valign="top">
+    <tr class="field">
+      <th class="field-name">Parameters:</th>
+      <td class="field-body">
+        <ul class="first simple">
+            <li>
+              <b><code>html</code></b>
+                  (<code><span title="str">str</span></code>)
+              –
+              <div class="doc-md-description">
+                <p>HTML rendered from Markdown source as string</p>
+              </div>
+            </li>
+            <li>
+              <b><code>page</code></b>
+                  (<code><a class="autorefs autorefs-internal" title="mkdocs.structure.pages.Page" href="../themes/#mkdocs.structure.pages.Page">Page</a></code>)
+              –
+              <div class="doc-md-description">
+                <p><code>mkdocs.structure.pages.Page</code> instance</p>
+              </div>
+            </li>
+            <li>
+              <b><code>config</code></b>
+                  (<code><span title="mkdocs.config.defaults.MkDocsConfig">MkDocsConfig</span></code>)
+              –
+              <div class="doc-md-description">
+                <p>global configuration object</p>
+              </div>
+            </li>
+            <li>
+              <b><code>files</code></b>
+                  (<code><a class="autorefs autorefs-internal" title="mkdocs.structure.files.Files" href="../api/#mkdocs.structure.files.Files">Files</a></code>)
+              –
+              <div class="doc-md-description">
+                <p>global files collection</p>
+              </div>
+            </li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
-
-<p><span class="doc-section-title">Returns:</span></p>
-    <ul>
-        <li class="doc-section-item field-body">
-              <code><span title="str">str</span> | None</code>
-          –
-          <div class="doc-md-description">
-            <p>HTML rendered from Markdown source as string</p>
-          </div>
-        </li>
-    </ul>
-
+<table class="field-list">
+  <colgroup>
+    <col class="field-name" />
+    <col class="field-body" />
+  </colgroup>
+  <tbody valign="top">
+    <tr class="field">
+      <th class="field-name">Returns:</th>
+      <td class="field-body">
+        <ul class="first simple">
+            <li>
+                  <code><span title="str">str</span> | None</code>
+              –
+              <div class="doc-md-description">
+                <p>HTML rendered from Markdown source as string</p>
+              </div>
+            </li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
     </div>
 
@@ -2077,54 +2357,76 @@ HTML body of the page.</p>
 and can be used to alter the context for that specific page only.</p>
 
 
-<p><span class="doc-section-title">Parameters:</span></p>
-    <ul>
-        <li class="doc-section-item field-body">
-            <b><code>context</code></b>
-              (<code><a class="autorefs autorefs-internal" title="mkdocs.utils.templates.TemplateContext" href="../api/#mkdocs.utils.templates.TemplateContext">TemplateContext</a></code>)
-          –
-          <div class="doc-md-description">
-            <p>dict of template context variables</p>
-          </div>
-        </li>
-        <li class="doc-section-item field-body">
-            <b><code>page</code></b>
-              (<code><a class="autorefs autorefs-internal" title="mkdocs.structure.pages.Page" href="../themes/#mkdocs.structure.pages.Page">Page</a></code>)
-          –
-          <div class="doc-md-description">
-            <p><code>mkdocs.structure.pages.Page</code> instance</p>
-          </div>
-        </li>
-        <li class="doc-section-item field-body">
-            <b><code>config</code></b>
-              (<code><span title="mkdocs.config.defaults.MkDocsConfig">MkDocsConfig</span></code>)
-          –
-          <div class="doc-md-description">
-            <p>global configuration object</p>
-          </div>
-        </li>
-        <li class="doc-section-item field-body">
-            <b><code>nav</code></b>
-              (<code><a class="autorefs autorefs-internal" title="mkdocs.structure.nav.Navigation" href="../themes/#mkdocs.structure.nav.Navigation">Navigation</a></code>)
-          –
-          <div class="doc-md-description">
-            <p>global navigation object</p>
-          </div>
-        </li>
-    </ul>
+<table class="field-list">
+  <colgroup>
+    <col class="field-name" />
+    <col class="field-body" />
+  </colgroup>
+  <tbody valign="top">
+    <tr class="field">
+      <th class="field-name">Parameters:</th>
+      <td class="field-body">
+        <ul class="first simple">
+            <li>
+              <b><code>context</code></b>
+                  (<code><a class="autorefs autorefs-internal" title="mkdocs.utils.templates.TemplateContext" href="../api/#mkdocs.utils.templates.TemplateContext">TemplateContext</a></code>)
+              –
+              <div class="doc-md-description">
+                <p>dict of template context variables</p>
+              </div>
+            </li>
+            <li>
+              <b><code>page</code></b>
+                  (<code><a class="autorefs autorefs-internal" title="mkdocs.structure.pages.Page" href="../themes/#mkdocs.structure.pages.Page">Page</a></code>)
+              –
+              <div class="doc-md-description">
+                <p><code>mkdocs.structure.pages.Page</code> instance</p>
+              </div>
+            </li>
+            <li>
+              <b><code>config</code></b>
+                  (<code><span title="mkdocs.config.defaults.MkDocsConfig">MkDocsConfig</span></code>)
+              –
+              <div class="doc-md-description">
+                <p>global configuration object</p>
+              </div>
+            </li>
+            <li>
+              <b><code>nav</code></b>
+                  (<code><a class="autorefs autorefs-internal" title="mkdocs.structure.nav.Navigation" href="../themes/#mkdocs.structure.nav.Navigation">Navigation</a></code>)
+              –
+              <div class="doc-md-description">
+                <p>global navigation object</p>
+              </div>
+            </li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
-
-<p><span class="doc-section-title">Returns:</span></p>
-    <ul>
-        <li class="doc-section-item field-body">
-              <code><a class="autorefs autorefs-internal" title="mkdocs.utils.templates.TemplateContext" href="../api/#mkdocs.utils.templates.TemplateContext">TemplateContext</a> | None</code>
-          –
-          <div class="doc-md-description">
-            <p>dict of template context variables</p>
-          </div>
-        </li>
-    </ul>
-
+<table class="field-list">
+  <colgroup>
+    <col class="field-name" />
+    <col class="field-body" />
+  </colgroup>
+  <tbody valign="top">
+    <tr class="field">
+      <th class="field-name">Returns:</th>
+      <td class="field-body">
+        <ul class="first simple">
+            <li>
+                  <code><a class="autorefs autorefs-internal" title="mkdocs.utils.templates.TemplateContext" href="../api/#mkdocs.utils.templates.TemplateContext">TemplateContext</a> | None</code>
+              –
+              <div class="doc-md-description">
+                <p>dict of template context variables</p>
+              </div>
+            </li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
     </div>
 
@@ -2144,46 +2446,68 @@ page. If an empty string is returned, the page is skipped and nothing is
 written to disc.</p>
 
 
-<p><span class="doc-section-title">Parameters:</span></p>
-    <ul>
-        <li class="doc-section-item field-body">
-            <b><code>output</code></b>
-              (<code><span title="str">str</span></code>)
-          –
-          <div class="doc-md-description">
-            <p>output of rendered template as string</p>
-          </div>
-        </li>
-        <li class="doc-section-item field-body">
-            <b><code>page</code></b>
-              (<code><a class="autorefs autorefs-internal" title="mkdocs.structure.pages.Page" href="../themes/#mkdocs.structure.pages.Page">Page</a></code>)
-          –
-          <div class="doc-md-description">
-            <p><code>mkdocs.structure.pages.Page</code> instance</p>
-          </div>
-        </li>
-        <li class="doc-section-item field-body">
-            <b><code>config</code></b>
-              (<code><span title="mkdocs.config.defaults.MkDocsConfig">MkDocsConfig</span></code>)
-          –
-          <div class="doc-md-description">
-            <p>global configuration object</p>
-          </div>
-        </li>
-    </ul>
+<table class="field-list">
+  <colgroup>
+    <col class="field-name" />
+    <col class="field-body" />
+  </colgroup>
+  <tbody valign="top">
+    <tr class="field">
+      <th class="field-name">Parameters:</th>
+      <td class="field-body">
+        <ul class="first simple">
+            <li>
+              <b><code>output</code></b>
+                  (<code><span title="str">str</span></code>)
+              –
+              <div class="doc-md-description">
+                <p>output of rendered template as string</p>
+              </div>
+            </li>
+            <li>
+              <b><code>page</code></b>
+                  (<code><a class="autorefs autorefs-internal" title="mkdocs.structure.pages.Page" href="../themes/#mkdocs.structure.pages.Page">Page</a></code>)
+              –
+              <div class="doc-md-description">
+                <p><code>mkdocs.structure.pages.Page</code> instance</p>
+              </div>
+            </li>
+            <li>
+              <b><code>config</code></b>
+                  (<code><span title="mkdocs.config.defaults.MkDocsConfig">MkDocsConfig</span></code>)
+              –
+              <div class="doc-md-description">
+                <p>global configuration object</p>
+              </div>
+            </li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
-
-<p><span class="doc-section-title">Returns:</span></p>
-    <ul>
-        <li class="doc-section-item field-body">
-              <code><span title="str">str</span> | None</code>
-          –
-          <div class="doc-md-description">
-            <p>output of rendered template as string</p>
-          </div>
-        </li>
-    </ul>
-
+<table class="field-list">
+  <colgroup>
+    <col class="field-name" />
+    <col class="field-body" />
+  </colgroup>
+  <tbody valign="top">
+    <tr class="field">
+      <th class="field-name">Returns:</th>
+      <td class="field-body">
+        <ul class="first simple">
+            <li>
+                  <code><span title="str">str</span> | None</code>
+              –
+              <div class="doc-md-description">
+                <p>output of rendered template as string</p>
+              </div>
+            </li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
     </div>
 
@@ -2270,7 +2594,6 @@ instead they can start with <code>_on_</code> like in the the above example, or 
 
 
 
-
 <div class="doc doc-children">
 
 
@@ -2287,6 +2610,7 @@ instead they can start with <code>_on_</code> like in the the above example, or 
   </div>
 
     </div>
+
 
 </div></div>
 <h3 id="handling-errors">Handling Errors<a class="headerlink" href="#handling-errors" title="Permanent link"></a></h3>
@@ -2320,8 +2644,8 @@ not be raised directly. One of the subclasses should be raised instead.</p>
 
 
 
-
     </div>
+
 
 </div>
 
@@ -2353,8 +2677,8 @@ defined in a plugin's <a class="autorefs autorefs-internal" href="#config_scheme
 
 
 
-
     </div>
+
 
 </div>
 
@@ -2385,8 +2709,8 @@ not raise this error.</p>
 
 
 
-
     </div>
+
 
 </div>
 
@@ -2417,8 +2741,8 @@ events.</p>
 
 
 
-
     </div>
+
 
 </div><p>Unexpected and uncaught exceptions will interrupt the build process and produce
 typical Python tracebacks, which are useful for debugging your code. However,
@@ -2483,31 +2807,53 @@ if log.getEffectiveLevel() &lt;= logging.DEBUG:
         <p>Return a logger for plugins.</p>
 
 
-<p><span class="doc-section-title">Parameters:</span></p>
-    <ul>
-        <li class="doc-section-item field-body">
-            <b><code>name</code></b>
-              (<code><span title="str">str</span></code>)
-          –
-          <div class="doc-md-description">
-            <p>The name to use with <code>logging.getLogger</code>.</p>
-          </div>
-        </li>
-    </ul>
+<table class="field-list">
+  <colgroup>
+    <col class="field-name" />
+    <col class="field-body" />
+  </colgroup>
+  <tbody valign="top">
+    <tr class="field">
+      <th class="field-name">Parameters:</th>
+      <td class="field-body">
+        <ul class="first simple">
+            <li>
+              <b><code>name</code></b>
+                  (<code><span title="str">str</span></code>)
+              –
+              <div class="doc-md-description">
+                <p>The name to use with <code>logging.getLogger</code>.</p>
+              </div>
+            </li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
-
-<p><span class="doc-section-title">Returns:</span></p>
-    <ul>
-        <li class="doc-section-item field-body">
-              <code><span title="mkdocs.plugins.PrefixedLogger">PrefixedLogger</span></code>
-          –
-          <div class="doc-md-description">
-            <p>A logger configured to work well in MkDocs,
+<table class="field-list">
+  <colgroup>
+    <col class="field-name" />
+    <col class="field-body" />
+  </colgroup>
+  <tbody valign="top">
+    <tr class="field">
+      <th class="field-name">Returns:</th>
+      <td class="field-body">
+        <ul class="first simple">
+            <li>
+                  <code><span title="mkdocs.plugins.PrefixedLogger">PrefixedLogger</span></code>
+              –
+              <div class="doc-md-description">
+                <p>A logger configured to work well in MkDocs,
 prefixing each message with the plugin package name.</p>
-          </div>
-        </li>
-    </ul>
-
+              </div>
+            </li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 <details class="example" open>
   <summary>Example</summary>
@@ -2544,83 +2890,63 @@ entry point.</p>
 <p>Note that registering a plugin does not activate it. The user still needs to
 tell MkDocs to use it via the config.</p>
 <h3 id="publishing-a-plugin">Publishing a Plugin<a class="headerlink" href="#publishing-a-plugin" title="Permanent link"></a></h3>
-<p>You should publish a package on <a href="https://pypi.org/">PyPI</a>, then add it to the <a href="https://github.com/mkdocs/catalog">Catalog</a> for discoverability. Plugins are strongly recommended to have a unique plugin name (entry point name) according to the catalog.</p></div>
+<p>You should publish a package on <a href="https://pypi.org/">PyPI</a>, then add it to the <a href="https://github.com/mkdocs/catalog">Catalog</a> for discoverability. Plugins are strongly recommended to have a unique plugin name (entry point name) according to the catalog.</p>
+              
             </div>
-        </div>
-
-        <footer class="col-md-12">
-            <hr>
-                <p>Copyright &copy; 2014 <a href="https://twitter.com/starletdreaming">Tom Christie</a>, Maintained by the <a href="/about/release-notes/#maintenance-team">MkDocs Team</a>.</p>
-            <p>Documentation built with <a href="https://www.mkdocs.org/">MkDocs</a>.</p>
-        </footer>
-        <script src="../../js/bootstrap.bundle.min.js"></script>
-        <script>
-            var base_url = "../..",
-                shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
-        </script>
-        <script src="../../js/base.js"></script>
-        <script src="../../search/main.js"></script>
-
-        <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
-    <div class="modal-dialog modal-lg">
-        <div class="modal-content">
-            <div class="modal-header">
-                <h4 class="modal-title" id="searchModalLabel">Search</h4>
-                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-            </div>
-            <div class="modal-body">
-                <p>From here you can search these documents. Enter your search terms below.</p>
-                <form>
-                    <div class="form-group">
-                        <input type="search" class="form-control" placeholder="Search..." id="mkdocs-search-query" title="Type search term here">
-                    </div>
-                </form>
-                <div id="mkdocs-search-results" data-no-results-text="No results found"></div>
-            </div>
-            <div class="modal-footer">
-            </div>
-        </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../translations/" class="btn btn-neutral float-left" title="Translations"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../api/" class="btn btn-neutral float-right" title="API Reference">Next <span class="icon icon-circle-arrow-right"></span></a>
     </div>
-</div><div class="modal" id="mkdocs_keyboard_modal" tabindex="-1" role="dialog" aria-labelledby="keyboardModalLabel" aria-hidden="true">
-    <div class="modal-dialog">
-        <div class="modal-content">
-            <div class="modal-header">
-                <h4 class="modal-title" id="keyboardModalLabel">Keyboard Shortcuts</h4>
-                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-            </div>
-            <div class="modal-body">
-              <table class="table">
-                <thead>
-                  <tr>
-                    <th style="width: 20%;">Keys</th>
-                    <th>Action</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <td class="help shortcut"><kbd>?</kbd></td>
-                    <td>Open this help</td>
-                  </tr>
-                  <tr>
-                    <td class="next shortcut"><kbd>n</kbd></td>
-                    <td>Next page</td>
-                  </tr>
-                  <tr>
-                    <td class="prev shortcut"><kbd>p</kbd></td>
-                    <td>Previous page</td>
-                  </tr>
-                  <tr>
-                    <td class="search shortcut"><kbd>s</kbd></td>
-                    <td>Search</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-            <div class="modal-footer">
-            </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+      <p>Copyright &copy; 2014 <a href="https://twitter.com/starletdreaming">Tom Christie</a>, Maintained by the <a href="/about/release-notes/#maintenance-team">MkDocs Team</a>.</p>
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
         </div>
-    </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+        <span>
+          <a href="https://github.com/Ryan-oyr/mkdocs/" class="fa fa-github" style="color: #fcfcfc"> GitHub</a>
+        </span>
+    
+    
+      <span><a href="../translations/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../api/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
 </div>
+    <script src="../../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "../..";</script>
+    <script src="../../js/theme_extra.js"></script>
+    <script src="../../js/theme.js"></script>
+      <script src="../../js/mathjax-config.js"></script>
+      <script src="../../js/load-mathjax.js"></script>
+      <script src="../../js/mermaid-init.js"></script>
+      <script src="../../js/search-enhance.js"></script>
+      <script src="../../js/ai-config.js"></script>
+      <script src="../../js/ai-assistant.js"></script>
+      <script src="../../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
 
-    </body>
+</body>
 </html>

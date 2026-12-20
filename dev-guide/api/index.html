@@ -1,242 +1,272 @@
 <!DOCTYPE html>
-<html lang="en" data-bs-theme="auto">
-    <head>
-        <meta charset="utf-8">
-        <meta http-equiv="X-UA-Compatible" content="IE=edge">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        
-        <meta name="author" content="MkDocs Team">
-        <link rel="canonical" href="https://www.mkdocs.org/dev-guide/api/">
-        <link rel="shortcut icon" href="../../img/favicon.ico">
-        <title>API Reference - MkDocs</title>
-        <link href="../../css/bootstrap.min.css" rel="stylesheet">
-        <link href="../../css/fontawesome.min.css" rel="stylesheet">
-        <link href="../../css/brands.min.css" rel="stylesheet">
-        <link href="../../css/solid.min.css" rel="stylesheet">
-        <link href="../../css/v4-font-face.min.css" rel="stylesheet">
-        <link href="../../css/base.css" rel="stylesheet">
-        <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" disabled>
-        <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github-dark.min.css" disabled>
-        <link href="../../assets/_mkdocstrings.css" rel="stylesheet">
-        <link href="../../css/extra.css" rel="stylesheet">
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="author" content="MkDocs Team" /><link rel="canonical" href="https://ryan-oyr.github.io/mkdocs/dev-guide/api/" />
+      <link rel="shortcut icon" href="../../img/favicon.ico" />
+    <title>API Reference - MkDocs</title>
+    <link rel="stylesheet" href="../../css/theme.css" />
+    <link rel="stylesheet" href="../../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="../../assets/_mkdocstrings.css" rel="stylesheet" />
+        <link href="../../css/extra.css" rel="stylesheet" />
+        <link href="../../css/enhance.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "API Reference";
+        var mkdocs_page_input_path = "dev-guide\\api.md";
+        var mkdocs_page_url = "/mkdocs/dev-guide/api/";
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
         <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/languages/yaml.min.js"></script>
         <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/languages/django.min.js"></script>
-        <script>hljs.highlightAll();</script>
-        <script async src="https://www.googletagmanager.com/gtag/js?id=G-274394082"></script>
-        <script>
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
+      <script>hljs.highlightAll();</script> 
+      <script async src="https://www.googletagmanager.com/gtag/js?id=G-274394082"></script>
+      <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
 
-          gtag('config', "G-274394082");
-        </script> 
-    </head>
+        gtag('config', "G-274394082");
+      </script>
+</head>
 
-    <body>
-        <div class="navbar fixed-top navbar-expand-lg navbar-dark bg-primary">
-            <div class="container">
-                <a class="navbar-brand" href="../..">MkDocs</a>
-                <!-- Expander button -->
-                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar-collapse" aria-controls="navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
+<body class="wy-body-for-nav" role="document">
 
-                <!-- Expanded navigation -->
-                <div id="navbar-collapse" class="navbar-collapse collapse">
-                        <!-- Main navigation -->
-                        <ul class="nav navbar-nav">
-                            <li class="nav-item">
-                                <a href="../.." class="nav-link">Home</a>
-                            </li>
-                            <li class="nav-item">
-                                <a href="../../getting-started/" class="nav-link">Getting Started</a>
-                            </li>
-                            <li class="nav-item">
-                                <a href="../../jxnu/" class="nav-link">jxnu</a>
-                            </li>
-                            <li class="nav-item dropdown">
-                                <a href="#" class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown"  aria-expanded="false">User Guide</a>
-                                <ul class="dropdown-menu">
-                                    
-<li>
-    <a href="../../user-guide/" class="dropdown-item">User Guide</a>
-</li>
-                                    
-<li>
-    <a href="../../user-guide/installation/" class="dropdown-item">Installation</a>
-</li>
-                                    
-<li>
-    <a href="../../user-guide/writing-your-docs/" class="dropdown-item">Writing Your Docs</a>
-</li>
-                                    
-<li>
-    <a href="../../user-guide/choosing-your-theme/" class="dropdown-item">Choosing Your Theme</a>
-</li>
-                                    
-<li>
-    <a href="../../user-guide/customizing-your-theme/" class="dropdown-item">Customizing Your Theme</a>
-</li>
-                                    
-<li>
-    <a href="../../user-guide/localizing-your-theme/" class="dropdown-item">Localizing Your Theme</a>
-</li>
-                                    
-<li>
-    <a href="../../user-guide/configuration/" class="dropdown-item">Configuration</a>
-</li>
-                                    
-<li>
-    <a href="../../user-guide/cli/" class="dropdown-item">Command Line Interface</a>
-</li>
-                                    
-<li>
-    <a href="../../user-guide/deploying-your-docs/" class="dropdown-item">Deploying Your Docs</a>
-</li>
-                                </ul>
-                            </li>
-                            <li class="nav-item dropdown">
-                                <a href="#" class="nav-link dropdown-toggle active" aria-current="page" role="button" data-bs-toggle="dropdown"  aria-expanded="false">Developer Guide</a>
-                                <ul class="dropdown-menu">
-                                    
-<li>
-    <a href="../" class="dropdown-item">Developer Guide</a>
-</li>
-                                    
-<li>
-    <a href="../themes/" class="dropdown-item">Themes</a>
-</li>
-                                    
-<li>
-    <a href="../translations/" class="dropdown-item">Translations</a>
-</li>
-                                    
-<li>
-    <a href="../plugins/" class="dropdown-item">Plugins</a>
-</li>
-                                    
-<li>
-    <a href="./" class="dropdown-item active" aria-current="page">API Reference</a>
-</li>
-                                </ul>
-                            </li>
-                            <li class="nav-item dropdown">
-                                <a href="#" class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown"  aria-expanded="false">About</a>
-                                <ul class="dropdown-menu">
-                                    
-<li>
-    <a href="../../about/release-notes/" class="dropdown-item">Release Notes</a>
-</li>
-                                    
-<li>
-    <a href="../../about/contributing/" class="dropdown-item">Contributing</a>
-</li>
-                                    
-<li>
-    <a href="../../about/license/" class="dropdown-item">License</a>
-</li>
-                                </ul>
-                            </li>
-                        </ul>
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href="../.." class="icon icon-home"> MkDocs
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
 
-                    <ul class="nav navbar-nav ms-md-auto">
-                        <li class="nav-item">
-                            <a href="#" class="nav-link" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">
-                                <i class="fa fa-search"></i> Search
-                            </a>
-                        </li>
-                            <li class="nav-item">
-                                <a rel="prev" href="../plugins/" class="nav-link">
-                                    <i class="fa fa-arrow-left"></i> Previous
-                                </a>
-                            </li>
-                            <li class="nav-item">
-                                <a rel="next" href="../../about/release-notes/" class="nav-link">
-                                    Next <i class="fa fa-arrow-right"></i>
-                                </a>
-                            </li>
-                            <li class="nav-item">
-                                <a href="https://github.com/mkdocs/mkdocs/blob/master/docs/dev-guide/api.md" class="nav-link"><i class="fa-brands fa-github"></i> Edit on GitHub</a>
-                            </li>
-                            <li class="nav-item dropdown">
-                              <button id="theme-menu" aria-expanded="false" data-bs-toggle="dropdown" data-bs-display="static" aria-label="Toggle theme" class="nav-link dropdown-toggle">
-                                <i class="fa-solid fa-circle-half-stroke fa-fw"></i>
-                                <span class="d-lg-none ms-2">Toggle theme</span>
-                              </button>
-                              <ul class="dropdown-menu dropdown-menu-end">
-                                <li>
-                                  <button class="dropdown-item d-flex align-items-center" data-bs-theme-value="light" aria-pressed="false">
-                                    <i class="fa-solid fa-sun fa-fw"></i>
-                                    <span class="ms-2">Light</span>
-                                    <i class="fa-solid fa-check ms-auto d-none"></i>
-                                  </button>
-                                </li>
-                                <li>
-                                  <button class="dropdown-item d-flex align-items-center" data-bs-theme-value="dark" aria-pressed="false">
-                                    <i class="fa-solid fa-moon fa-fw"></i>
-                                    <span class="ms-2">Dark</span>
-                                    <i class="fa-solid fa-check ms-auto d-none"></i>
-                                  </button>
-                                </li>
-                                <li>
-                                  <button class="dropdown-item d-flex align-items-center" data-bs-theme-value="auto" aria-pressed="true">
-                                    <i class="fa-solid fa-circle-half-stroke fa-fw"></i>
-                                    <span class="ms-2">Auto</span>
-                                    <i class="fa-solid fa-check ms-auto"></i>
-                                  </button>
-                                </li>
-                              </ul>
-                            </li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-        <script src="../../js/darkmode.js"></script>
-
-        <div class="container">
-            <div class="row">
-                    <div class="col-md-3"><div class="navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
-    <div class="navbar-header">
-        <button type="button" class="navbar-toggler collapsed" data-bs-toggle="collapse" data-bs-target="#toc-collapse" title="Table of Contents">
-            <span class="fa fa-angle-down"></span>
-        </button>
-    </div>
-
-    
-    <div id="toc-collapse" class="navbar-collapse collapse card bg-body-tertiary">
-        <ul class="nav flex-column">
-            
-            <li class="nav-item" data-bs-level="1"><a href="#api-reference" class="nav-link">API reference</a>
-              <ul class="nav flex-column">
-            <li class="nav-item" data-bs-level="2"><a href="#mkdocs.structure.files.Files" class="nav-link">Files</a>
-              <ul class="nav flex-column">
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../..">Home</a>
+                </li>
               </ul>
-            </li>
-            <li class="nav-item" data-bs-level="2"><a href="#mkdocs.structure.files.File" class="nav-link">File</a>
-              <ul class="nav flex-column">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../../getting-started/">Getting Started</a>
+                </li>
               </ul>
-            </li>
-            <li class="nav-item" data-bs-level="2"><a href="#mkdocs.config.base.Config" class="nav-link">Config</a>
-              <ul class="nav flex-column">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../../demo/">我的演示</a>
+                </li>
               </ul>
-            </li>
-            <li class="nav-item" data-bs-level="2"><a href="#mkdocs.utils.templates.TemplateContext" class="nav-link">TemplateContext</a>
-              <ul class="nav flex-column">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../../jxnu/">jxnu</a>
+                </li>
               </ul>
-            </li>
-            <li class="nav-item" data-bs-level="2"><a href="#mkdocs.livereload.LiveReloadServer" class="nav-link">LiveReloadServer</a>
-              <ul class="nav flex-column">
+              <p class="caption"><span class="caption-text">User Guide</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../../user-guide/">User Guide</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../user-guide/installation/">Installation</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../user-guide/writing-your-docs/">Writing Your Docs</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../user-guide/choosing-your-theme/">Choosing Your Theme</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../user-guide/customizing-your-theme/">Customizing Your Theme</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../user-guide/localizing-your-theme/">Localizing Your Theme</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../user-guide/configuration/">Configuration</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../user-guide/cli/">Command Line Interface</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../user-guide/deploying-your-docs/">Deploying Your Docs</a>
+                  </li>
               </ul>
-            </li>
-              </ul>
-            </li>
+              <p class="caption"><span class="caption-text">Developer Guide</span></p>
+              <ul class="current">
+                  <li class="toctree-l1"><a class="reference internal" href="../">Developer Guide</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../themes/">Themes</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../translations/">Translations</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../plugins/">Plugins</a>
+                  </li>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">API Reference</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#mkdocs.structure.files.Files">Files</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#mkdocs.structure.files.Files.src_paths">src_paths</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#mkdocs.structure.files.Files.src_uris">src_uris</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#mkdocs.structure.files.Files.__iter__">__iter__</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#mkdocs.structure.files.Files.__len__">__len__</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#mkdocs.structure.files.Files.__contains__">__contains__</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#mkdocs.structure.files.Files.get_file_from_path">get_file_from_path</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#mkdocs.structure.files.Files.append">append</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#mkdocs.structure.files.Files.remove">remove</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#mkdocs.structure.files.Files.copy_static_files">copy_static_files</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#mkdocs.structure.files.Files.documentation_pages">documentation_pages</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#mkdocs.structure.files.Files.static_pages">static_pages</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#mkdocs.structure.files.Files.media_files">media_files</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#mkdocs.structure.files.Files.javascript_files">javascript_files</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#mkdocs.structure.files.Files.css_files">css_files</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#mkdocs.structure.files.Files.add_files_from_theme">add_files_from_theme</a>
+    </li>
         </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#mkdocs.structure.files.File">File</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#mkdocs.structure.files.File.src_uri">src_uri</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#mkdocs.structure.files.File.generated_by">generated_by</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#mkdocs.structure.files.File.dest_path">dest_path</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#mkdocs.structure.files.File.src_path">src_path</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#mkdocs.structure.files.File.src_dir">src_dir</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#mkdocs.structure.files.File.dest_dir">dest_dir</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#mkdocs.structure.files.File.use_directory_urls">use_directory_urls</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#mkdocs.structure.files.File.inclusion">inclusion</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#mkdocs.structure.files.File.name">name</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#mkdocs.structure.files.File.dest_uri">dest_uri</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#mkdocs.structure.files.File.url">url</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#mkdocs.structure.files.File.abs_src_path">abs_src_path</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#mkdocs.structure.files.File.abs_dest_path">abs_dest_path</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#mkdocs.structure.files.File.content_bytes">content_bytes</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#mkdocs.structure.files.File.content_string">content_string</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#mkdocs.structure.files.File.generated">generated</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#mkdocs.structure.files.File.edit_uri">edit_uri</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#mkdocs.structure.files.File.url_relative_to">url_relative_to</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#mkdocs.structure.files.File.copy_file">copy_file</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#mkdocs.structure.files.File.is_documentation_page">is_documentation_page</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#mkdocs.structure.files.File.is_static_page">is_static_page</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#mkdocs.structure.files.File.is_media_file">is_media_file</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#mkdocs.structure.files.File.is_javascript">is_javascript</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#mkdocs.structure.files.File.is_css">is_css</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#mkdocs.config.base.Config">Config</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#mkdocs.config.base.Config.__new__">__new__</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#mkdocs.config.base.Config.set_defaults">set_defaults</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#mkdocs.config.base.Config.load_dict">load_dict</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#mkdocs.config.base.Config.load_file">load_file</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#mkdocs.utils.templates.TemplateContext">TemplateContext</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#mkdocs.utils.templates.TemplateContext.nav">nav</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#mkdocs.utils.templates.TemplateContext.pages">pages</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#mkdocs.utils.templates.TemplateContext.base_url">base_url</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#mkdocs.utils.templates.TemplateContext.extra_css">extra_css</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#mkdocs.utils.templates.TemplateContext.extra_javascript">extra_javascript</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#mkdocs.utils.templates.TemplateContext.mkdocs_version">mkdocs_version</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#mkdocs.utils.templates.TemplateContext.build_date_utc">build_date_utc</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#mkdocs.utils.templates.TemplateContext.config">config</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#mkdocs.utils.templates.TemplateContext.page">page</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#mkdocs.livereload.LiveReloadServer">LiveReloadServer</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#mkdocs.livereload.LiveReloadServer.watch">watch</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#mkdocs.livereload.LiveReloadServer.unwatch">unwatch</a>
+    </li>
+        </ul>
+    </li>
+    </ul>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">About</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../../about/release-notes/">Release Notes</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../about/contributing/">Contributing</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../about/license/">License</a>
+                  </li>
+              </ul>
+      </div>
     </div>
-</div></div>
-                    <div class="col-md-9" role="main">
+    </nav>
 
-<h1 id="api-reference">API reference<a class="headerlink" href="#api-reference" title="Permanent link"></a></h1>
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../..">MkDocs</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href="../.." class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">Developer Guide</li>
+      <li class="breadcrumb-item active">API Reference</li>
+    <li class="wy-breadcrumbs-aside">
+          <a href="https://github.com/Ryan-oyr/mkdocs/blob/master/docs/dev-guide/api.md" class="icon icon-github"> Edit on GitHub</a>
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="api-reference">API reference<a class="headerlink" href="#api-reference" title="Permanent link"></a></h1>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
 <p>The main entry point to the API is through <a href="../plugins/#events">Events</a> that are received by plugins. These events' descriptions link back to this page.</p>
@@ -259,7 +289,6 @@
 
 
         <p>A collection of <a class="autorefs autorefs-internal" title="mkdocs.structure.files.File" href="#mkdocs.structure.files.File">File</a> objects.</p>
-
 
 
 
@@ -570,6 +599,7 @@
 
     </div>
 
+
 </div>
 
 <div class="doc doc-object doc-class">
@@ -612,7 +642,6 @@ originated from that path in the <code>docs</code> directory, and other values a
 <p>For Markdown files (determined by the file extension in <code>src_uri</code>) the destination content
 will be the rendered content, and <code>dest_uri</code> will have the <code>.html</code> extension and some
 additional transformations to the path, based on <code>use_directory_urls</code>.</p>
-
 
 
 
@@ -1176,6 +1205,7 @@ For generated files this should be set to <code>None</code>.</p>
 
     </div>
 
+
 </div>
 
 <div class="doc doc-object doc-class">
@@ -1199,7 +1229,6 @@ For generated files this should be set to <code>None</code>.</p>
 <p>It should be subclassed and have <code>ConfigOption</code>s defined as attributes.
 For examples, see mkdocs/contrib/search/<strong>init</strong>.py and mkdocs/config/defaults.py.</p>
 <p>Behavior as it was prior to MkDocs 1.4 is now handled by LegacyConfig.</p>
-
 
 
 
@@ -1300,6 +1329,7 @@ default if it has one.</p>
 
     </div>
 
+
 </div>
 
 <div class="doc doc-object doc-class">
@@ -1316,7 +1346,6 @@ default if it has one.</p>
     <div class="doc doc-contents first">
             <p class="doc doc-class-bases">
               Bases: <code><span title="typing.TypedDict">TypedDict</span></code></p>
-
 
 
 
@@ -1526,6 +1555,7 @@ default if it has one.</p>
 
     </div>
 
+
 </div>
 
 <div class="doc doc-object doc-class">
@@ -1542,7 +1572,6 @@ default if it has one.</p>
     <div class="doc doc-contents first">
             <p class="doc doc-class-bases">
               Bases: <code><span title="socketserver.ThreadingMixIn">ThreadingMixIn</span></code>, <code><span title="wsgiref.simple_server.WSGIServer">WSGIServer</span></code></p>
-
 
 
 
@@ -1608,83 +1637,64 @@ default if it has one.</p>
 
     </div>
 
-</div></div>
-            </div>
-        </div>
 
-        <footer class="col-md-12">
-            <hr>
-                <p>Copyright &copy; 2014 <a href="https://twitter.com/starletdreaming">Tom Christie</a>, Maintained by the <a href="/about/release-notes/#maintenance-team">MkDocs Team</a>.</p>
-            <p>Documentation built with <a href="https://www.mkdocs.org/">MkDocs</a>.</p>
-        </footer>
-        <script src="../../js/bootstrap.bundle.min.js"></script>
-        <script>
-            var base_url = "../..",
-                shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
-        </script>
-        <script src="../../js/base.js"></script>
-        <script src="../../search/main.js"></script>
-
-        <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
-    <div class="modal-dialog modal-lg">
-        <div class="modal-content">
-            <div class="modal-header">
-                <h4 class="modal-title" id="searchModalLabel">Search</h4>
-                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-            </div>
-            <div class="modal-body">
-                <p>From here you can search these documents. Enter your search terms below.</p>
-                <form>
-                    <div class="form-group">
-                        <input type="search" class="form-control" placeholder="Search..." id="mkdocs-search-query" title="Type search term here">
-                    </div>
-                </form>
-                <div id="mkdocs-search-results" data-no-results-text="No results found"></div>
-            </div>
-            <div class="modal-footer">
-            </div>
-        </div>
-    </div>
-</div><div class="modal" id="mkdocs_keyboard_modal" tabindex="-1" role="dialog" aria-labelledby="keyboardModalLabel" aria-hidden="true">
-    <div class="modal-dialog">
-        <div class="modal-content">
-            <div class="modal-header">
-                <h4 class="modal-title" id="keyboardModalLabel">Keyboard Shortcuts</h4>
-                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-            </div>
-            <div class="modal-body">
-              <table class="table">
-                <thead>
-                  <tr>
-                    <th style="width: 20%;">Keys</th>
-                    <th>Action</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <td class="help shortcut"><kbd>?</kbd></td>
-                    <td>Open this help</td>
-                  </tr>
-                  <tr>
-                    <td class="next shortcut"><kbd>n</kbd></td>
-                    <td>Next page</td>
-                  </tr>
-                  <tr>
-                    <td class="prev shortcut"><kbd>p</kbd></td>
-                    <td>Previous page</td>
-                  </tr>
-                  <tr>
-                    <td class="search shortcut"><kbd>s</kbd></td>
-                    <td>Search</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-            <div class="modal-footer">
-            </div>
-        </div>
-    </div>
 </div>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../plugins/" class="btn btn-neutral float-left" title="Plugins"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../../about/release-notes/" class="btn btn-neutral float-right" title="Release Notes">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
 
-    </body>
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+      <p>Copyright &copy; 2014 <a href="https://twitter.com/starletdreaming">Tom Christie</a>, Maintained by the <a href="/about/release-notes/#maintenance-team">MkDocs Team</a>.</p>
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+        <span>
+          <a href="https://github.com/Ryan-oyr/mkdocs/" class="fa fa-github" style="color: #fcfcfc"> GitHub</a>
+        </span>
+    
+    
+      <span><a href="../plugins/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../../about/release-notes/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "../..";</script>
+    <script src="../../js/theme_extra.js"></script>
+    <script src="../../js/theme.js"></script>
+      <script src="../../js/mathjax-config.js"></script>
+      <script src="../../js/load-mathjax.js"></script>
+      <script src="../../js/mermaid-init.js"></script>
+      <script src="../../js/search-enhance.js"></script>
+      <script src="../../js/ai-config.js"></script>
+      <script src="../../js/ai-assistant.js"></script>
+      <script src="../../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
 </html>
