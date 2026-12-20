@@ -1,0 +1,17 @@
+[build]
+  publish = "netlify/dist"
+
+[functions]
+  directory = "netlify/functions"
+
+[[redirects]]
+  from = "/chat/completions"
+  to = "/.netlify/functions/chat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/health"
+  to = "/.netlify/functions/chat"
+  status = 200
+  force = true

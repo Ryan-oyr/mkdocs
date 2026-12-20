@@ -12,7 +12,7 @@
  */
 window.MKDOCS_AI_CONFIG = {
   enabled: true,          // 是否展示 AI 阅读助手入口
-  apiBase: 'https://mkdocs-ai-proxy.oyrmkdocs.workers.dev', // Cloudflare Worker 代理地址（密钥保存在 Worker 服务端）
+  apiBase: 'https://oyr-mkdocs-ai.netlify.app', // Netlify Function 代理（国内网络可直连；内部已配置 Cloudflare Worker 兜底/DeepSeek）
   model: 'deepseek-chat', // DeepSeek 对话模型
   timeoutMs: 30000        // 单次请求超时时间（毫秒），真实大模型响应可能超过 5 秒
 };
