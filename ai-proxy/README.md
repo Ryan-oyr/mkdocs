@@ -41,7 +41,7 @@ window.MKDOCS_AI_CONFIG = {
   enabled: true,
   apiBase: 'https://mkdocs-ai-proxy.<你的子域>.workers.dev',
   model: 'deepseek-chat',
-  timeoutMs: 5000
+  timeoutMs: 30000
 };
 ```
 
@@ -59,7 +59,7 @@ python -m mkdocs build --clean
 - 正式展示前，建议把 `wrangler.toml` 的 `ALLOWED_ORIGINS` 从 `*` 改为你的站点域名和本机地址，例如：
   `ALLOWED_ORIGINS = "https://ryan-oyr.github.io,http://localhost:8000,http://127.0.0.1:8765"`，修改后重新执行 `npx wrangler deploy`。
 - 在 DeepSeek 平台设置较小的可用额度或消费提醒，避免 Worker 地址外泄后被他人消耗额度。
-- 本地可直接通过 `python -m mkdocs serve` 验证；若 5 秒内未返回，前端会按设计自动降级为本地摘要，不影响页面阅读。
+- 本地可直接通过 `python -m mkdocs serve` 验证；若 30 秒内未返回，前端会按设计自动降级为本地摘要，不影响页面阅读。
 
 ## 五、本地测试 Worker（可选）
 

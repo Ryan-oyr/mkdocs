@@ -2,7 +2,7 @@
  * 功能：
  *   1. 页面自动摘要：点击“生成摘要”后才请求，不自动发起；
  *   2. 站内问答：基于当前页面内容回答读者问题，分点呈现；
- *   3. 右侧面板交互，5 秒超时，失败时友好提示并降级为本地摘要，不阻断阅读；
+ *   3. 右侧面板交互，默认 30 秒超时，失败时友好提示并降级为本地摘要，不阻断阅读；
  *   4. 界面固定标注“AI 生成内容仅供参考”；
  *   5. API 密钥仅保存在浏览器 localStorage，不写入仓库与站点文件。
  */
@@ -15,7 +15,7 @@
     return;
   }
 
-  var TIMEOUT_MS = Number(config.timeoutMs) > 0 ? Number(config.timeoutMs) : 5000;
+  var TIMEOUT_MS = Number(config.timeoutMs) > 0 ? Number(config.timeoutMs) : 20000;
 
   /* ------------------------------ 工具函数 ------------------------------ */
 
@@ -193,7 +193,7 @@
     container.appendChild(ul);
   }
 
-  /* 调用兼容 OpenAI Chat Completions 的接口，带 5 秒超时 */
+  /* 调用兼容 OpenAI Chat Completions 的接口，带超时控制 */
   function requestAI(messages, settings) {
     return new Promise(function (resolve, reject) {
       if (!window.fetch || !window.AbortController) {

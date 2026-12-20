@@ -12,7 +12,7 @@
  */
 window.MKDOCS_AI_CONFIG = {
   enabled: true,          // 是否展示 AI 阅读助手入口
-  apiBase: '',            // 填写 Cloudflare Worker 代理地址，或兼容 OpenAI 的接口基础地址
+  apiBase: 'https://mkdocs-ai-proxy.oyrmkdocs.workers.dev', // Cloudflare Worker 代理地址（密钥保存在 Worker 服务端）
   model: 'deepseek-chat', // DeepSeek 对话模型
-  timeoutMs: 5000         // 单次请求超时时间（毫秒），超时后降级
+  timeoutMs: 30000        // 单次请求超时时间（毫秒），真实大模型响应可能超过 5 秒
 };

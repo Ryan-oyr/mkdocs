@@ -15,7 +15,7 @@ const UPSTREAM = 'https://api.deepseek.com/chat/completions';
 const DEFAULT_MODEL = 'deepseek-chat';
 const MAX_INPUT_CHARS = 12000;
 const MAX_CONTENT_CHARS = 6000;
-const UPSTREAM_TIMEOUT_MS = 15000;
+const UPSTREAM_TIMEOUT_MS = 25000;
 
 function jsonResponse(obj, status, corsHeaders) {
   return new Response(JSON.stringify(obj), {
