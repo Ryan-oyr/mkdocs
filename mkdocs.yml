@@ -21,6 +21,7 @@ nav:
   - Home: index.md
   - Getting Started: getting-started.md
   - 我的演示: demo.md
+  - 演示文章: demo-article.md
   - jxnu: jxnu.md
   - User Guide: user-guide/
   - Developer Guide: dev-guide/
